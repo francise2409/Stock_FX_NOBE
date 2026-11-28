@@ -1,6 +1,6 @@
 {
   "file": "phan tich dong tien_2026.xlsm",
-  "updated_at": "27/11/2026 23:30:59",
+  "updated_at": "28/11/2026 23:30:52",
   "months": {
     "April": {
       "stats": {
@@ -1938,8 +1938,8 @@
         "vnindex_dau_thang": 1710.02,
         "vnindex_cuoi_thang": 1653.9,
         "tang_truong": -0.0328,
-        "tong_gtgd": 278614.03,
-        "avg_gtgd_20ng": 10715.92,
+        "tong_gtgd": 278709.87,
+        "avg_gtgd_20ng": 10719.61,
         "tong_lenh_khop": null,
         "avg_lenh_20ng": null,
         "muc_do": null
@@ -2176,8 +2176,8 @@
           "open": 1639.29,
           "high": 1662.83,
           "low": 1639.23,
-          "vol_kl": 460498300.0,
-          "val_ty": 9181.21
+          "vol_kl": 537838800.0,
+          "val_ty": 9277.05
         }
       ],
       "khoi_ngoai": [
@@ -2533,24 +2533,24 @@
         },
         {
           "date": "26/11/2026",
-          "kl_rong": 21314400.0,
-          "gt_rong": 510.67,
-          "kl_mua": 70374700.0,
-          "gt_mua": 1797.53,
-          "kl_ban": 49060300.0,
-          "gt_ban": 1286.85,
+          "kl_rong": 23625050.0,
+          "gt_rong": 562.13,
+          "kl_mua": 77779377.0,
+          "gt_mua": 1927.11,
+          "kl_ban": 54154327.0,
+          "gt_ban": 1364.98,
           "pct_chg": null,
           "trang_thai": "Mua ròng",
-          "cuong_do": 0.1656,
+          "cuong_do": 0.1708,
           "xu_huong": "↑↑ Mua ròng tăng mạnh",
-          "delta_gt": -0.1067
+          "delta_gt": -0.0423
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -344281079.0,
-        "tb_kl_rong": -13241579.9615,
-        "tong_gt_rong": -18819.66,
-        "tb_gt_rong": -723.8331
+        "tong_kl_rong": -341970429.0,
+        "tb_kl_rong": -13152708.8077,
+        "tong_gt_rong": -18768.2,
+        "tb_gt_rong": -721.8538
       },
       "dat_lenh": [
         {
@@ -2880,13 +2880,13 @@
         },
         {
           "date": "26/11/2026",
-          "sl_mua": 0.0,
-          "kl_mua": 0.0,
-          "kltb_mua": 0.0,
-          "sl_ban": 0.0,
-          "kl_ban": 0.0,
-          "kltb_ban": 0.0,
-          "kl_rong": null,
+          "sl_mua": 314856.0,
+          "kl_mua": 1034476878.0,
+          "kltb_mua": 3286.0,
+          "sl_ban": 240335.0,
+          "kl_ban": 936387919.0,
+          "kltb_ban": 3896.0,
+          "kl_rong": 98088959.0,
           "xu_huong": null,
           "pct_du": null,
           "pct_kltb": null
