@@ -1,0 +1,2772 @@
+{
+ "as_of": "30/11/2026",
+ "updated_at": "30/11/2026 22:16",
+ "flow_status": "Dòng tiền CafeF cập nhật đến 30/11/2026",
+ "market": {
+  "score": 17.6,
+  "zone": "XẤU",
+  "color": "C00000",
+  "alloc": 0.0,
+  "score_5d": 19.4,
+  "close": 1652.64,
+  "components": [
+   {
+    "key": "trend",
+    "name": "Xu hướng (MA)",
+    "w": 0.25,
+    "v": -1.0
+   },
+   {
+    "key": "momentum",
+    "name": "Động lượng 20 phiên",
+    "w": 0.1,
+    "v": -0.852
+   },
+   {
+    "key": "volume",
+    "name": "Thanh khoản",
+    "w": 0.1,
+    "v": 0.325
+   },
+   {
+    "key": "distribution",
+    "name": "Ngày phân phối (25 phiên)",
+    "w": 0.15,
+    "v": -0.667
+   },
+   {
+    "key": "breadth",
+    "name": "Độ rộng (% mã > MA50)",
+    "w": 0.15,
+    "v": -1
+   },
+   {
+    "key": "foreign",
+    "name": "Khối ngoại ròng 10 phiên",
+    "w": 0.1,
+    "v": -0.446
+   },
+   {
+    "key": "prop",
+    "name": "Tự doanh ròng 10 phiên",
+    "w": 0.05,
+    "v": -0.663
+   },
+   {
+    "key": "orderbook",
+    "name": "Cung-cầu lệnh đặt",
+    "w": 0.1,
+    "v": -0.171
+   }
+  ]
+ },
+ "history": [
+  {
+   "d": "26/11/2025",
+   "s": 25.9,
+   "c": 1680.36
+  },
+  {
+   "d": "27/11/2025",
+   "s": 29.3,
+   "c": 1684.32
+  },
+  {
+   "d": "28/11/2025",
+   "s": 42.0,
+   "c": 1690.99
+  },
+  {
+   "d": "01/12/2025",
+   "s": 55.6,
+   "c": 1701.67
+  },
+  {
+   "d": "02/12/2025",
+   "s": 51.6,
+   "c": 1717.06
+  },
+  {
+   "d": "03/12/2025",
+   "s": 52.3,
+   "c": 1731.77
+  },
+  {
+   "d": "04/12/2025",
+   "s": 53.7,
+   "c": 1737.24
+  },
+  {
+   "d": "05/12/2025",
+   "s": 57.6,
+   "c": 1741.32
+  },
+  {
+   "d": "08/12/2025",
+   "s": 63.8,
+   "c": 1753.74
+  },
+  {
+   "d": "09/12/2025",
+   "s": 61.1,
+   "c": 1747.17
+  },
+  {
+   "d": "10/12/2025",
+   "s": 56.8,
+   "c": 1718.98
+  },
+  {
+   "d": "11/12/2025",
+   "s": 50.9,
+   "c": 1698.9
+  },
+  {
+   "d": "12/12/2025",
+   "s": 32.6,
+   "c": 1646.89
+  },
+  {
+   "d": "15/12/2025",
+   "s": 37.1,
+   "c": 1646.01
+  },
+  {
+   "d": "16/12/2025",
+   "s": 42.1,
+   "c": 1679.18
+  },
+  {
+   "d": "17/12/2025",
+   "s": 37.7,
+   "c": 1673.66
+  },
+  {
+   "d": "18/12/2025",
+   "s": 42.9,
+   "c": 1676.98
+  },
+  {
+   "d": "19/12/2025",
+   "s": 55.9,
+   "c": 1704.31
+  },
+  {
+   "d": "22/12/2025",
+   "s": 56.9,
+   "c": 1751.03
+  },
+  {
+   "d": "23/12/2025",
+   "s": 59.0,
+   "c": 1772.15
+  },
+  {
+   "d": "24/12/2025",
+   "s": 65.0,
+   "c": 1782.82
+  },
+  {
+   "d": "25/12/2025",
+   "s": 58.5,
+   "c": 1742.85
+  },
+  {
+   "d": "26/12/2025",
+   "s": 56.1,
+   "c": 1729.8
+  },
+  {
+   "d": "29/12/2025",
+   "s": 59.1,
+   "c": 1754.84
+  },
+  {
+   "d": "30/12/2025",
+   "s": 62.1,
+   "c": 1766.9
+  },
+  {
+   "d": "31/12/2025",
+   "s": 63.4,
+   "c": 1784.49
+  },
+  {
+   "d": "05/01/2026",
+   "s": 61.1,
+   "c": 1788.4
+  },
+  {
+   "d": "06/01/2026",
+   "s": 62.1,
+   "c": 1816.27
+  },
+  {
+   "d": "07/01/2026",
+   "s": 71.4,
+   "c": 1861.58
+  },
+  {
+   "d": "08/01/2026",
+   "s": 71.0,
+   "c": 1855.56
+  },
+  {
+   "d": "09/01/2026",
+   "s": 71.4,
+   "c": 1867.9
+  },
+  {
+   "d": "12/01/2026",
+   "s": 79.0,
+   "c": 1877.33
+  },
+  {
+   "d": "13/01/2026",
+   "s": 80.4,
+   "c": 1902.93
+  },
+  {
+   "d": "14/01/2026",
+   "s": 76.8,
+   "c": 1894.44
+  },
+  {
+   "d": "15/01/2026",
+   "s": 78.8,
+   "c": 1864.8
+  },
+  {
+   "d": "16/01/2026",
+   "s": 74.6,
+   "c": 1879.13
+  },
+  {
+   "d": "19/01/2026",
+   "s": 72.8,
+   "c": 1896.59
+  },
+  {
+   "d": "20/01/2026",
+   "s": 70.0,
+   "c": 1893.78
+  },
+  {
+   "d": "21/01/2026",
+   "s": 64.1,
+   "c": 1885.44
+  },
+  {
+   "d": "22/01/2026",
+   "s": 65.1,
+   "c": 1882.73
+  },
+  {
+   "d": "23/01/2026",
+   "s": 61.2,
+   "c": 1870.79
+  },
+  {
+   "d": "26/01/2026",
+   "s": 48.4,
+   "c": 1843.72
+  },
+  {
+   "d": "27/01/2026",
+   "s": 53.1,
+   "c": 1830.5
+  },
+  {
+   "d": "28/01/2026",
+   "s": 46.2,
+   "c": 1802.91
+  },
+  {
+   "d": "29/01/2026",
+   "s": 49.1,
+   "c": 1814.98
+  },
+  {
+   "d": "30/01/2026",
+   "s": 52.7,
+   "c": 1829.04
+  },
+  {
+   "d": "02/02/2026",
+   "s": 49.2,
+   "c": 1806.5
+  },
+  {
+   "d": "03/02/2026",
+   "s": 52.4,
+   "c": 1813.4
+  },
+  {
+   "d": "04/02/2026",
+   "s": 47.8,
+   "c": 1791.43
+  },
+  {
+   "d": "05/02/2026",
+   "s": 38.7,
+   "c": 1782.56
+  },
+  {
+   "d": "06/02/2026",
+   "s": 25.7,
+   "c": 1755.49
+  },
+  {
+   "d": "09/02/2026",
+   "s": 25.2,
+   "c": 1754.82
+  },
+  {
+   "d": "10/02/2026",
+   "s": 24.9,
+   "c": 1754.03
+  },
+  {
+   "d": "11/02/2026",
+   "s": 36.0,
+   "c": 1796.85
+  },
+  {
+   "d": "12/02/2026",
+   "s": 40.2,
+   "c": 1814.09
+  },
+  {
+   "d": "13/02/2026",
+   "s": 44.6,
+   "c": 1824.09
+  },
+  {
+   "d": "23/02/2026",
+   "s": 48.3,
+   "c": 1860.14
+  },
+  {
+   "d": "24/02/2026",
+   "s": 49.8,
+   "c": 1867.62
+  },
+  {
+   "d": "25/02/2026",
+   "s": 50.9,
+   "c": 1860.91
+  },
+  {
+   "d": "26/02/2026",
+   "s": 48.4,
+   "c": 1879.64
+  },
+  {
+   "d": "27/02/2026",
+   "s": 49.2,
+   "c": 1880.33
+  },
+  {
+   "d": "02/03/2026",
+   "s": 43.2,
+   "c": 1846.1
+  },
+  {
+   "d": "03/03/2026",
+   "s": 32.5,
+   "c": 1813.14
+  },
+  {
+   "d": "04/03/2026",
+   "s": 41.9,
+   "c": 1818.27
+  },
+  {
+   "d": "05/03/2026",
+   "s": 30.3,
+   "c": 1808.51
+  },
+  {
+   "d": "06/03/2026",
+   "s": 22.4,
+   "c": 1767.84
+  },
+  {
+   "d": "09/03/2026",
+   "s": 12.0,
+   "c": 1652.79
+  },
+  {
+   "d": "10/03/2026",
+   "s": 12.1,
+   "c": 1676.73
+  },
+  {
+   "d": "11/03/2026",
+   "s": 20.4,
+   "c": 1728.34
+  },
+  {
+   "d": "12/03/2026",
+   "s": 21.9,
+   "c": 1709.61
+  },
+  {
+   "d": "13/03/2026",
+   "s": 21.2,
+   "c": 1696.24
+  },
+  {
+   "d": "16/03/2026",
+   "s": 23.5,
+   "c": 1693.21
+  },
+  {
+   "d": "17/03/2026",
+   "s": 26.5,
+   "c": 1710.29
+  },
+  {
+   "d": "18/03/2026",
+   "s": 23.5,
+   "c": 1713.83
+  },
+  {
+   "d": "19/03/2026",
+   "s": 21.0,
+   "c": 1699.13
+  },
+  {
+   "d": "20/03/2026",
+   "s": 20.9,
+   "c": 1647.81
+  },
+  {
+   "d": "23/03/2026",
+   "s": 16.5,
+   "c": 1591.17
+  },
+  {
+   "d": "24/03/2026",
+   "s": 17.2,
+   "c": 1614.77
+  },
+  {
+   "d": "25/03/2026",
+   "s": 17.3,
+   "c": 1658.19
+  },
+  {
+   "d": "26/03/2026",
+   "s": 15.8,
+   "c": 1644.63
+  },
+  {
+   "d": "27/03/2026",
+   "s": 11.8,
+   "c": 1672.8
+  },
+  {
+   "d": "30/03/2026",
+   "s": 12.3,
+   "c": 1662.54
+  },
+  {
+   "d": "31/03/2026",
+   "s": 12.2,
+   "c": 1674.49
+  },
+  {
+   "d": "01/04/2026",
+   "s": 20.7,
+   "c": 1702.93
+  },
+  {
+   "d": "02/04/2026",
+   "s": 22.5,
+   "c": 1694.82
+  },
+  {
+   "d": "03/04/2026",
+   "s": 20.8,
+   "c": 1684.04
+  },
+  {
+   "d": "06/04/2026",
+   "s": 23.6,
+   "c": 1674.99
+  },
+  {
+   "d": "07/04/2026",
+   "s": 22.0,
+   "c": 1677.54
+  },
+  {
+   "d": "08/04/2026",
+   "s": 45.2,
+   "c": 1756.55
+  },
+  {
+   "d": "09/04/2026",
+   "s": 39.8,
+   "c": 1736.68
+  },
+  {
+   "d": "10/04/2026",
+   "s": 46.6,
+   "c": 1750.0
+  },
+  {
+   "d": "13/04/2026",
+   "s": 56.1,
+   "c": 1758.96
+  },
+  {
+   "d": "14/04/2026",
+   "s": 55.8,
+   "c": 1775.65
+  },
+  {
+   "d": "15/04/2026",
+   "s": 53.2,
+   "c": 1800.65
+  },
+  {
+   "d": "16/04/2026",
+   "s": 52.2,
+   "c": 1819.83
+  },
+  {
+   "d": "17/04/2026",
+   "s": 56.2,
+   "c": 1817.17
+  },
+  {
+   "d": "20/04/2026",
+   "s": 56.0,
+   "c": 1837.11
+  },
+  {
+   "d": "21/04/2026",
+   "s": 55.3,
+   "c": 1833.48
+  },
+  {
+   "d": "22/04/2026",
+   "s": 56.6,
+   "c": 1857.3
+  },
+  {
+   "d": "23/04/2026",
+   "s": 57.5,
+   "c": 1870.36
+  },
+  {
+   "d": "24/04/2026",
+   "s": 61.6,
+   "c": 1853.29
+  },
+  {
+   "d": "28/04/2026",
+   "s": 60.9,
+   "c": 1875.84
+  },
+  {
+   "d": "29/04/2026",
+   "s": 60.8,
+   "c": 1854.1
+  },
+  {
+   "d": "04/05/2026",
+   "s": 68.8,
+   "c": 1854.06
+  },
+  {
+   "d": "05/05/2026",
+   "s": 64.1,
+   "c": 1874.85
+  },
+  {
+   "d": "06/05/2026",
+   "s": 66.7,
+   "c": 1891.2
+  },
+  {
+   "d": "07/05/2026",
+   "s": 67.4,
+   "c": 1909.01
+  },
+  {
+   "d": "08/05/2026",
+   "s": 63.7,
+   "c": 1915.37
+  },
+  {
+   "d": "11/05/2026",
+   "s": 61.5,
+   "c": 1895.5
+  },
+  {
+   "d": "12/05/2026",
+   "s": 63.8,
+   "c": 1901.1
+  },
+  {
+   "d": "13/05/2026",
+   "s": 63.1,
+   "c": 1898.37
+  },
+  {
+   "d": "14/05/2026",
+   "s": 63.5,
+   "c": 1925.46
+  },
+  {
+   "d": "15/05/2026",
+   "s": 60.4,
+   "c": 1921.6
+  },
+  {
+   "d": "18/05/2026",
+   "s": 60.5,
+   "c": 1927.94
+  },
+  {
+   "d": "19/05/2026",
+   "s": 59.0,
+   "c": 1912.93
+  },
+  {
+   "d": "20/05/2026",
+   "s": 59.7,
+   "c": 1913.23
+  },
+  {
+   "d": "21/05/2026",
+   "s": 56.2,
+   "c": 1896.89
+  },
+  {
+   "d": "22/05/2026",
+   "s": 44.3,
+   "c": 1877.13
+  },
+  {
+   "d": "25/05/2026",
+   "s": 45.2,
+   "c": 1886.03
+  },
+  {
+   "d": "26/05/2026",
+   "s": 47.8,
+   "c": 1884.18
+  },
+  {
+   "d": "27/05/2026",
+   "s": 47.4,
+   "c": 1874.43
+  },
+  {
+   "d": "28/05/2026",
+   "s": 42.2,
+   "c": 1863.67
+  },
+  {
+   "d": "29/05/2026",
+   "s": 43.6,
+   "c": 1863.49
+  },
+  {
+   "d": "01/06/2026",
+   "s": 43.2,
+   "c": 1844.54
+  },
+  {
+   "d": "02/06/2026",
+   "s": 33.1,
+   "c": 1826.47
+  },
+  {
+   "d": "03/06/2026",
+   "s": 32.0,
+   "c": 1819.01
+  },
+  {
+   "d": "04/06/2026",
+   "s": 31.3,
+   "c": 1831.55
+  },
+  {
+   "d": "05/06/2026",
+   "s": 34.9,
+   "c": 1838.9
+  },
+  {
+   "d": "08/06/2026",
+   "s": 24.2,
+   "c": 1790.53
+  },
+  {
+   "d": "09/06/2026",
+   "s": 25.8,
+   "c": 1793.05
+  },
+  {
+   "d": "10/06/2026",
+   "s": 26.8,
+   "c": 1803.71
+  },
+  {
+   "d": "11/06/2026",
+   "s": 26.5,
+   "c": 1798.61
+  },
+  {
+   "d": "12/06/2026",
+   "s": 27.5,
+   "c": 1791.65
+  },
+  {
+   "d": "15/06/2026",
+   "s": 27.0,
+   "c": 1799.31
+  },
+  {
+   "d": "16/06/2026",
+   "s": 27.5,
+   "c": 1807.94
+  },
+  {
+   "d": "17/06/2026",
+   "s": 25.2,
+   "c": 1806.2
+  },
+  {
+   "d": "18/06/2026",
+   "s": 30.2,
+   "c": 1830.47
+  },
+  {
+   "d": "19/06/2026",
+   "s": 30.8,
+   "c": 1824.53
+  },
+  {
+   "d": "22/06/2026",
+   "s": 42.0,
+   "c": 1857.91
+  },
+  {
+   "d": "23/06/2026",
+   "s": 46.4,
+   "c": 1869.04
+  },
+  {
+   "d": "24/06/2026",
+   "s": 47.3,
+   "c": 1878.02
+  },
+  {
+   "d": "25/06/2026",
+   "s": 46.4,
+   "c": 1863.07
+  },
+  {
+   "d": "26/06/2026",
+   "s": 50.9,
+   "c": 1871.91
+  },
+  {
+   "d": "29/06/2026",
+   "s": 47.7,
+   "c": 1854.97
+  },
+  {
+   "d": "30/06/2026",
+   "s": 53.9,
+   "c": 1860.01
+  },
+  {
+   "d": "01/07/2026",
+   "s": 61.6,
+   "c": 1867.21
+  },
+  {
+   "d": "02/07/2026",
+   "s": 59.5,
+   "c": 1866.35
+  },
+  {
+   "d": "03/07/2026",
+   "s": 57.4,
+   "c": 1862.08
+  },
+  {
+   "d": "06/07/2026",
+   "s": 46.3,
+   "c": 1843.5
+  },
+  {
+   "d": "07/07/2026",
+   "s": 50.1,
+   "c": 1848.25
+  },
+  {
+   "d": "08/07/2026",
+   "s": 49.5,
+   "c": 1853.7
+  },
+  {
+   "d": "09/07/2026",
+   "s": 45.6,
+   "c": 1840.7
+  },
+  {
+   "d": "10/07/2026",
+   "s": 42.4,
+   "c": 1828.34
+  },
+  {
+   "d": "13/07/2026",
+   "s": 36.5,
+   "c": 1800.54
+  },
+  {
+   "d": "14/07/2026",
+   "s": 37.2,
+   "c": 1806.63
+  },
+  {
+   "d": "15/07/2026",
+   "s": 32.0,
+   "c": 1782.12
+  },
+  {
+   "d": "16/07/2026",
+   "s": 28.4,
+   "c": 1804.24
+  },
+  {
+   "d": "17/07/2026",
+   "s": 30.1,
+   "c": 1787.45
+  },
+  {
+   "d": "20/07/2026",
+   "s": 21.8,
+   "c": 1743.51
+  },
+  {
+   "d": "21/07/2026",
+   "s": 20.4,
+   "c": 1730.56
+  },
+  {
+   "d": "22/07/2026",
+   "s": 19.1,
+   "c": 1668.53
+  },
+  {
+   "d": "23/07/2026",
+   "s": 18.9,
+   "c": 1699.38
+  },
+  {
+   "d": "24/07/2026",
+   "s": 15.7,
+   "c": 1686.11
+  },
+  {
+   "d": "27/07/2026",
+   "s": 15.4,
+   "c": 1669.01
+  },
+  {
+   "d": "28/07/2026",
+   "s": 14.6,
+   "c": 1680.62
+  },
+  {
+   "d": "29/07/2026",
+   "s": 16.8,
+   "c": 1704.68
+  },
+  {
+   "d": "30/07/2026",
+   "s": 17.5,
+   "c": 1744.66
+  },
+  {
+   "d": "31/07/2026",
+   "s": 18.7,
+   "c": 1735.78
+  },
+  {
+   "d": "03/08/2026",
+   "s": 30.1,
+   "c": 1762.84
+  },
+  {
+   "d": "04/08/2026",
+   "s": 34.6,
+   "c": 1777.23
+  },
+  {
+   "d": "05/08/2026",
+   "s": 34.4,
+   "c": 1776.46
+  },
+  {
+   "d": "06/08/2026",
+   "s": 28.4,
+   "c": 1764.78
+  },
+  {
+   "d": "07/08/2026",
+   "s": 32.8,
+   "c": 1768.06
+  },
+  {
+   "d": "10/08/2026",
+   "s": 45.2,
+   "c": 1776.77
+  },
+  {
+   "d": "11/08/2026",
+   "s": 40.5,
+   "c": 1773.41
+  },
+  {
+   "d": "12/08/2026",
+   "s": 45.4,
+   "c": 1793.18
+  },
+  {
+   "d": "13/08/2026",
+   "s": 34.0,
+   "c": 1765.63
+  },
+  {
+   "d": "14/08/2026",
+   "s": 31.0,
+   "c": 1729.08
+  },
+  {
+   "d": "17/08/2026",
+   "s": 34.2,
+   "c": 1727.46
+  },
+  {
+   "d": "18/08/2026",
+   "s": 33.3,
+   "c": 1732.02
+  },
+  {
+   "d": "19/08/2026",
+   "s": 34.5,
+   "c": 1726.69
+  },
+  {
+   "d": "20/08/2026",
+   "s": 39.7,
+   "c": 1734.24
+  },
+  {
+   "d": "21/08/2026",
+   "s": 48.8,
+   "c": 1768.12
+  },
+  {
+   "d": "24/08/2026",
+   "s": 63.3,
+   "c": 1788.78
+  },
+  {
+   "d": "25/08/2026",
+   "s": 64.9,
+   "c": 1791.41
+  },
+  {
+   "d": "26/08/2026",
+   "s": 69.0,
+   "c": 1821.32
+  },
+  {
+   "d": "27/08/2026",
+   "s": 69.5,
+   "c": 1831.56
+  },
+  {
+   "d": "28/08/2026",
+   "s": 68.4,
+   "c": 1832.12
+  },
+  {
+   "d": "03/09/2026",
+   "s": 65.6,
+   "c": 1827.72
+  },
+  {
+   "d": "04/09/2026",
+   "s": 65.8,
+   "c": 1853.08
+  },
+  {
+   "d": "07/09/2026",
+   "s": 60.6,
+   "c": 1821.64
+  },
+  {
+   "d": "08/09/2026",
+   "s": 62.4,
+   "c": 1830.44
+  },
+  {
+   "d": "09/09/2026",
+   "s": 62.4,
+   "c": 1827.12
+  },
+  {
+   "d": "10/09/2026",
+   "s": 60.6,
+   "c": 1829.23
+  },
+  {
+   "d": "11/09/2026",
+   "s": 53.6,
+   "c": 1795.21
+  },
+  {
+   "d": "14/09/2026",
+   "s": 40.3,
+   "c": 1788.23
+  },
+  {
+   "d": "15/09/2026",
+   "s": 55.5,
+   "c": 1811.15
+  },
+  {
+   "d": "16/09/2026",
+   "s": 57.1,
+   "c": 1810.11
+  },
+  {
+   "d": "17/09/2026",
+   "s": 60.1,
+   "c": 1822.77
+  },
+  {
+   "d": "18/09/2026",
+   "s": 58.1,
+   "c": 1815.66
+  },
+  {
+   "d": "21/09/2026",
+   "s": 51.1,
+   "c": 1799.67
+  },
+  {
+   "d": "22/09/2026",
+   "s": 59.2,
+   "c": 1816.93
+  },
+  {
+   "d": "23/09/2026",
+   "s": 49.0,
+   "c": 1801.65
+  },
+  {
+   "d": "24/09/2026",
+   "s": 38.8,
+   "c": 1775.09
+  },
+  {
+   "d": "25/09/2026",
+   "s": 40.7,
+   "c": 1785.11
+  },
+  {
+   "d": "28/09/2026",
+   "s": 36.0,
+   "c": 1780.68
+  },
+  {
+   "d": "29/09/2026",
+   "s": 31.4,
+   "c": 1777.73
+  },
+  {
+   "d": "30/09/2026",
+   "s": 24.2,
+   "c": 1768.62
+  },
+  {
+   "d": "01/10/2026",
+   "s": 20.9,
+   "c": 1749.3
+  },
+  {
+   "d": "02/10/2026",
+   "s": 13.8,
+   "c": 1737.71
+  },
+  {
+   "d": "05/10/2026",
+   "s": 16.7,
+   "c": 1753.2
+  },
+  {
+   "d": "06/10/2026",
+   "s": 19.8,
+   "c": 1759.08
+  },
+  {
+   "d": "07/10/2026",
+   "s": 20.0,
+   "c": 1753.39
+  },
+  {
+   "d": "08/10/2026",
+   "s": 19.7,
+   "c": 1738.97
+  },
+  {
+   "d": "09/10/2026",
+   "s": 19.2,
+   "c": 1735.09
+  },
+  {
+   "d": "12/10/2026",
+   "s": 18.7,
+   "c": 1720.98
+  },
+  {
+   "d": "13/10/2026",
+   "s": 16.5,
+   "c": 1719.42
+  },
+  {
+   "d": "14/10/2026",
+   "s": 16.4,
+   "c": 1704.87
+  },
+  {
+   "d": "15/10/2026",
+   "s": 17.9,
+   "c": 1698.35
+  },
+  {
+   "d": "16/10/2026",
+   "s": 17.3,
+   "c": 1705.91
+  },
+  {
+   "d": "19/10/2026",
+   "s": 11.6,
+   "c": 1689.84
+  },
+  {
+   "d": "20/10/2026",
+   "s": 12.0,
+   "c": 1691.97
+  },
+  {
+   "d": "21/10/2026",
+   "s": 18.4,
+   "c": 1738.67
+  },
+  {
+   "d": "22/10/2026",
+   "s": 24.3,
+   "c": 1760.63
+  },
+  {
+   "d": "23/10/2026",
+   "s": 36.4,
+   "c": 1774.15
+  },
+  {
+   "d": "26/10/2026",
+   "s": 29.2,
+   "c": 1763.55
+  },
+  {
+   "d": "27/10/2026",
+   "s": 28.2,
+   "c": 1761.87
+  },
+  {
+   "d": "28/10/2026",
+   "s": 27.9,
+   "c": 1766.65
+  },
+  {
+   "d": "29/10/2026",
+   "s": 28.3,
+   "c": 1755.61
+  },
+  {
+   "d": "30/10/2026",
+   "s": 24.7,
+   "c": 1741.62
+  },
+  {
+   "d": "02/11/2026",
+   "s": 16.9,
+   "c": 1710.72
+  },
+  {
+   "d": "03/11/2026",
+   "s": 16.7,
+   "c": 1699.62
+  },
+  {
+   "d": "04/11/2026",
+   "s": 27.4,
+   "c": 1733.02
+  },
+  {
+   "d": "05/11/2026",
+   "s": 28.7,
+   "c": 1740.73
+  },
+  {
+   "d": "06/11/2026",
+   "s": 22.4,
+   "c": 1725.36
+  },
+  {
+   "d": "09/11/2026",
+   "s": 25.5,
+   "c": 1714.32
+  },
+  {
+   "d": "10/11/2026",
+   "s": 34.8,
+   "c": 1743.07
+  },
+  {
+   "d": "11/11/2026",
+   "s": 39.8,
+   "c": 1746.9
+  },
+  {
+   "d": "12/11/2026",
+   "s": 31.0,
+   "c": 1734.75
+  },
+  {
+   "d": "13/11/2026",
+   "s": 34.5,
+   "c": 1734.93
+  },
+  {
+   "d": "16/11/2026",
+   "s": 33.3,
+   "c": 1736.89
+  },
+  {
+   "d": "17/11/2026",
+   "s": 32.8,
+   "c": 1726.72
+  },
+  {
+   "d": "18/11/2026",
+   "s": 25.8,
+   "c": 1703.01
+  },
+  {
+   "d": "19/11/2026",
+   "s": 26.2,
+   "c": 1689.62
+  },
+  {
+   "d": "20/11/2026",
+   "s": 19.4,
+   "c": 1688.79
+  },
+  {
+   "d": "23/11/2026",
+   "s": 23.8,
+   "c": 1697.14
+  },
+  {
+   "d": "25/11/2026",
+   "s": 18.8,
+   "c": 1687.45
+  },
+  {
+   "d": "26/11/2026",
+   "s": 15.3,
+   "c": 1629.68
+  },
+  {
+   "d": "27/11/2026",
+   "s": 16.8,
+   "c": 1653.9
+  },
+  {
+   "d": "30/11/2026",
+   "s": 17.6,
+   "c": 1652.64
+  }
+ ],
+ "verdict": {
+  "month": "11/2026",
+  "mtd_return": -0.0511,
+  "liq_mtd": 11149.2125,
+  "liq_vs_3m": -0.1625,
+  "sessions": 20,
+  "nn_mtd": -10933.2373,
+  "td_mtd": -167.7815,
+  "score_avg": 25.375,
+  "score_now": 17.6,
+  "zone": "XẤU",
+  "alloc": 0.0,
+  "n_cheap": 19,
+  "n_ready": 2,
+  "n_expensive": 7,
+  "watchlist": "CTD, TPB, PC1, OCB, HDB, BHN",
+  "sell_list": "HRC, REE, POW, VPB, BVH, STB, OGC",
+  "verdict": "CHƯA MUA cổ phiếu mới. DCA ETF 30% như kế hoạch, giữ 70% tiền mặt cộng dồn sang tháng sau; chờ sentiment ≥ 45 (YẾU→TRUNG TÍNH) mới bắt đầu giải ngân vào mã RẺ có kỹ thuật khỏe. Mã đã vượt giá trị thực (nên bán nếu đang giữ / tránh mua): HRC, REE, POW, VPB, BVH, STB, OGC.",
+  "notes": [
+   "Khối ngoại bán ròng -10,933 tỷ trong tháng",
+   "VNINDEX giảm -5.1% từ đầu tháng"
+  ]
+ },
+ "zones": [
+  {
+   "name": "XẤU",
+   "to": 30,
+   "color": "C00000",
+   "alloc": 0.0
+  },
+  {
+   "name": "YẾU",
+   "to": 45,
+   "color": "ED7D31",
+   "alloc": 0.3
+  },
+  {
+   "name": "TRUNG TÍNH",
+   "to": 55,
+   "color": "BF9000",
+   "alloc": 0.5
+  },
+  {
+   "name": "TỐT",
+   "to": 70,
+   "color": "70AD47",
+   "alloc": 0.8
+  },
+  {
+   "name": "RẤT TỐT",
+   "to": 100,
+   "color": "00B050",
+   "alloc": 1.0
+  }
+ ],
+ "stocks": [
+  {
+   "ticker": "DBC",
+   "industry": "Food & Tobacco",
+   "action_mkt": "THEO DÕI - chờ thị trường",
+   "total": 70.7,
+   "val_class": "RẺ",
+   "price": 16400.0,
+   "iv": 44426.724,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 16000.0,
+   "upside_at_load": 1.7767,
+   "upside": 1.7089,
+   "price_chg_since_load": 0.025,
+   "psg_now": null,
+   "buy_price": 37022.27,
+   "sell_price": 49363.0267,
+   "to_buy_price": -0.557,
+   "trend": "Tăng",
+   "T": 0.98,
+   "rsi14": 54.2522,
+   "rs60": 0.0946,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    1.7089
+   ]
+  },
+  {
+   "ticker": "CTD",
+   "industry": "Construction & Engineering",
+   "action_mkt": "THEO DÕI - chờ thị trường",
+   "total": 69.4,
+   "val_class": "RẺ",
+   "price": 68500.0,
+   "iv": 91615.1139,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 69500.0,
+   "upside_at_load": 0.3182,
+   "upside": 0.3374,
+   "price_chg_since_load": -0.0144,
+   "psg_now": null,
+   "buy_price": 76345.9283,
+   "sell_price": 101794.571,
+   "to_buy_price": -0.1028,
+   "trend": "Tăng",
+   "T": 0.6,
+   "rsi14": 48.7253,
+   "rs60": 0.2408,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.3374
+   ]
+  },
+  {
+   "ticker": "TPB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 68.5,
+   "val_class": "RẺ",
+   "price": 12200.0,
+   "iv": 18561.0578,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 12100.0,
+   "upside_at_load": 0.534,
+   "upside": 0.5214,
+   "price_chg_since_load": 0.0083,
+   "psg_now": null,
+   "buy_price": 15467.5481,
+   "sell_price": 20623.3975,
+   "to_buy_price": -0.2113,
+   "trend": "Đi ngang/Tích lũy",
+   "T": 0.0,
+   "rsi14": 43.4335,
+   "rs60": 0.1086,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.5214
+   ]
+  },
+  {
+   "ticker": "PC1",
+   "industry": "Construction & Engineering",
+   "action_mkt": "CHỜ",
+   "total": 66.7,
+   "val_class": "RẺ",
+   "price": 16500.0,
+   "iv": 31967.7128,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 16500.0,
+   "upside_at_load": 0.9374,
+   "upside": 0.9374,
+   "price_chg_since_load": 0.0,
+   "psg_now": null,
+   "buy_price": 26639.7607,
+   "sell_price": 35519.6809,
+   "to_buy_price": -0.3806,
+   "trend": "Đi ngang/Tích lũy",
+   "T": -0.12,
+   "rsi14": 50.3835,
+   "rs60": 0.0584,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.9374
+   ]
+  },
+  {
+   "ticker": "OCB",
+   "industry": "Banking Services",
+   "action_mkt": "THEO DÕI - chờ thị trường",
+   "total": 65.8,
+   "val_class": "RẺ",
+   "price": 10550.0,
+   "iv": 13352.36,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 10550.0,
+   "upside_at_load": 0.2656,
+   "upside": 0.2656,
+   "price_chg_since_load": 0.0,
+   "psg_now": null,
+   "buy_price": 11126.9667,
+   "sell_price": 14835.9556,
+   "to_buy_price": -0.0519,
+   "trend": "Tăng",
+   "T": 0.6,
+   "rsi14": 49.6785,
+   "rs60": 0.1213,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.2656
+   ]
+  },
+  {
+   "ticker": "HDB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 65.0,
+   "val_class": "RẺ",
+   "price": 21400.0,
+   "iv": 30590.4579,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 21400.0,
+   "upside_at_load": 0.4295,
+   "upside": 0.4295,
+   "price_chg_since_load": 0.0,
+   "psg_now": null,
+   "buy_price": 25492.0483,
+   "sell_price": 33989.3977,
+   "to_buy_price": -0.1605,
+   "trend": "Đi ngang/Tích lũy",
+   "T": 0.0,
+   "rsi14": 36.543,
+   "rs60": 0.147,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.4295
+   ]
+  },
+  {
+   "ticker": "BHN",
+   "industry": "Beverages",
+   "action_mkt": "CHỜ",
+   "total": 61.8,
+   "val_class": "RẺ",
+   "price": 26500.0,
+   "iv": 37398.1371,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 24900.0,
+   "upside_at_load": 0.5019,
+   "upside": 0.4113,
+   "price_chg_since_load": 0.0643,
+   "psg_now": null,
+   "buy_price": 31165.1143,
+   "sell_price": 41553.4857,
+   "to_buy_price": -0.1497,
+   "trend": "Đi ngang/Tích lũy",
+   "T": -0.15,
+   "rsi14": 53.2468,
+   "rs60": 0.0511,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.4113
+   ]
+  },
+  {
+   "ticker": "CTG",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 61.2,
+   "val_class": "RẺ",
+   "price": 29950.0,
+   "iv": 48514.104,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 29500.0,
+   "upside_at_load": 0.6445,
+   "upside": 0.6198,
+   "price_chg_since_load": 0.0153,
+   "psg_now": null,
+   "buy_price": 40428.42,
+   "sell_price": 53904.56,
+   "to_buy_price": -0.2592,
+   "trend": "Giảm",
+   "T": -0.49,
+   "rsi14": 43.4997,
+   "rs60": 0.0695,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.6198
+   ]
+  },
+  {
+   "ticker": "NT2",
+   "industry": "Electrical Utilities & IPPs",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 58.5,
+   "val_class": "N/A",
+   "price": 23500.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 23450.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0021,
+   "psg_now": -0.2644,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Tăng",
+   "T": 1.0,
+   "rsi14": 56.4983,
+   "rs60": 0.3444,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "HAG",
+   "industry": "Food & Tobacco",
+   "action_mkt": "CHỜ",
+   "total": 56.0,
+   "val_class": "RẺ",
+   "price": 13850.0,
+   "iv": 29542.2594,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 13900.0,
+   "upside_at_load": 1.1253,
+   "upside": 1.133,
+   "price_chg_since_load": -0.0036,
+   "psg_now": null,
+   "buy_price": 24618.5495,
+   "sell_price": 32824.7327,
+   "to_buy_price": -0.4374,
+   "trend": "Đi ngang/Tích lũy",
+   "T": 0.0,
+   "rsi14": 48.5408,
+   "rs60": 0.1093,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    1.133
+   ]
+  },
+  {
+   "ticker": "MWG",
+   "industry": "Specialty Retailers",
+   "action_mkt": "CHỜ",
+   "total": 54.9,
+   "val_class": "RẺ",
+   "price": 69700.0,
+   "iv": 94962.563,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 68800.0,
+   "upside_at_load": 0.3803,
+   "upside": 0.3624,
+   "price_chg_since_load": 0.0131,
+   "psg_now": null,
+   "buy_price": 79135.4692,
+   "sell_price": 105513.9589,
+   "to_buy_price": -0.1192,
+   "trend": "Giảm",
+   "T": -0.45,
+   "rsi14": 40.2684,
+   "rs60": 0.0834,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.3624
+   ]
+  },
+  {
+   "ticker": "SSI",
+   "industry": "Investment Banking & Investment Services",
+   "action_mkt": "CHỜ",
+   "total": 54.5,
+   "val_class": "RẺ",
+   "price": 19100.0,
+   "iv": 27023.8631,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 18900.0,
+   "upside_at_load": 0.4298,
+   "upside": 0.4149,
+   "price_chg_since_load": 0.0106,
+   "psg_now": null,
+   "buy_price": 22519.8859,
+   "sell_price": 30026.5145,
+   "to_buy_price": -0.1519,
+   "trend": "Giảm",
+   "T": -0.65,
+   "rsi14": 41.2367,
+   "rs60": 0.0174,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.4149
+   ]
+  },
+  {
+   "ticker": "MBB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 54.0,
+   "val_class": "RẺ",
+   "price": 18300.0,
+   "iv": 25977.1526,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 18200.0,
+   "upside_at_load": 0.4273,
+   "upside": 0.4195,
+   "price_chg_since_load": 0.0055,
+   "psg_now": null,
+   "buy_price": 21647.6271,
+   "sell_price": 28863.5029,
+   "to_buy_price": -0.1546,
+   "trend": "Giảm",
+   "T": -0.7,
+   "rsi14": 38.9915,
+   "rs60": -0.0015,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.4195
+   ]
+  },
+  {
+   "ticker": "SBT",
+   "industry": "Food & Tobacco",
+   "action_mkt": "CHỜ",
+   "total": 53.3,
+   "val_class": "RẺ",
+   "price": 21300.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 21200.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0047,
+   "psg_now": 0.1017,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Đi ngang/Tích lũy",
+   "T": -0.18,
+   "rsi14": 50.4391,
+   "rs60": 0.0384,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "SAB",
+   "industry": "Beverages",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 52.5,
+   "val_class": "N/A",
+   "price": 44900.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 43600.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0298,
+   "psg_now": -0.2351,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Tăng",
+   "T": 0.6,
+   "rsi14": 66.3524,
+   "rs60": 0.1102,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "HPG",
+   "industry": "Metals & Mining",
+   "action_mkt": "CHỜ",
+   "total": 51.3,
+   "val_class": "RẺ",
+   "price": 20050.0,
+   "iv": 26718.9529,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 19900.0,
+   "upside_at_load": 0.3427,
+   "upside": 0.3326,
+   "price_chg_since_load": 0.0075,
+   "psg_now": null,
+   "buy_price": 22265.7941,
+   "sell_price": 29687.7254,
+   "to_buy_price": -0.0995,
+   "trend": "Giảm",
+   "T": -0.59,
+   "rsi14": 40.5306,
+   "rs60": 0.036,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.3326
+   ]
+  },
+  {
+   "ticker": "VIB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 50.1,
+   "val_class": "RẺ",
+   "price": 13250.0,
+   "iv": 16814.8834,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 13050.0,
+   "upside_at_load": 0.2885,
+   "upside": 0.269,
+   "price_chg_since_load": 0.0153,
+   "psg_now": null,
+   "buy_price": 14012.4028,
+   "sell_price": 18683.2037,
+   "to_buy_price": -0.0544,
+   "trend": "Giảm",
+   "T": -0.46,
+   "rsi14": 40.1271,
+   "rs60": 0.0813,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.269
+   ]
+  },
+  {
+   "ticker": "PPC",
+   "industry": "Electrical Utilities & IPPs",
+   "action_mkt": "CHỜ",
+   "total": 48.4,
+   "val_class": "RẺ",
+   "price": 8010.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 8010.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0,
+   "psg_now": 0.0486,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.51,
+   "rsi14": 34.7578,
+   "rs60": 0.0629,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "HAH",
+   "industry": "Transport Infrastructure",
+   "action_mkt": "CHỜ",
+   "total": 48.1,
+   "val_class": "RẺ",
+   "price": 44500.0,
+   "iv": 133500.8053,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 44500.0,
+   "upside_at_load": 2.0,
+   "upside": 2.0,
+   "price_chg_since_load": 0.0,
+   "psg_now": null,
+   "buy_price": 111250.6711,
+   "sell_price": 148334.2281,
+   "to_buy_price": -0.6,
+   "trend": "Giảm",
+   "T": -0.53,
+   "rsi14": 32.4328,
+   "rs60": 0.0571,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    2.0
+   ]
+  },
+  {
+   "ticker": "ANT",
+   "industry": "Food & Tobacco",
+   "action_mkt": "CHỜ",
+   "total": 46.7,
+   "val_class": "RẺ",
+   "price": 14100.0,
+   "iv": 138543.1077,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 14800.0,
+   "upside_at_load": 8.361,
+   "upside": 8.8258,
+   "price_chg_since_load": -0.0473,
+   "psg_now": null,
+   "buy_price": 115452.5897,
+   "sell_price": 153936.7863,
+   "to_buy_price": -0.8779,
+   "trend": "Giảm",
+   "T": -0.62,
+   "rsi14": 28.213,
+   "rs60": 0.025,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua · RSI 28 quá bán",
+   "upside_hist": [
+    8.8258
+   ]
+  },
+  {
+   "ticker": "HRC",
+   "industry": "Automobiles & Auto Parts",
+   "action_mkt": "TRÁNH",
+   "total": 46.6,
+   "val_class": "ĐẮT",
+   "price": 34300.0,
+   "iv": 30450.3205,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 33200.0,
+   "upside_at_load": -0.0828,
+   "upside": -0.1122,
+   "price_chg_since_load": 0.0331,
+   "psg_now": null,
+   "buy_price": 25375.2671,
+   "sell_price": 33833.6895,
+   "to_buy_price": 0.3517,
+   "trend": "Tăng",
+   "T": 0.58,
+   "rsi14": 59.2001,
+   "rs60": 0.0926,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.1122
+   ]
+  },
+  {
+   "ticker": "ACB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 45.1,
+   "val_class": "RẺ",
+   "price": 19600.0,
+   "iv": 52413.0884,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 19550.0,
+   "upside_at_load": 1.681,
+   "upside": 1.6741,
+   "price_chg_since_load": 0.0026,
+   "psg_now": null,
+   "buy_price": 43677.5736,
+   "sell_price": 58236.7648,
+   "to_buy_price": -0.5513,
+   "trend": "Giảm",
+   "T": -0.73,
+   "rsi14": 34.8183,
+   "rs60": -0.01,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    1.6741
+   ]
+  },
+  {
+   "ticker": "GAS",
+   "industry": "Oil & Gas",
+   "action_mkt": "CHỜ",
+   "total": 44.8,
+   "val_class": "RẺ",
+   "price": 71600.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 72500.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0124,
+   "psg_now": 0.123,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.75,
+   "rsi14": 44.9414,
+   "rs60": -0.0165,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "VCG",
+   "industry": "Construction & Engineering",
+   "action_mkt": "CHỜ",
+   "total": 44.6,
+   "val_class": "RẺ",
+   "price": 13750.0,
+   "iv": 116362.0461,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 13750.0,
+   "upside_at_load": 7.4627,
+   "upside": 7.4627,
+   "price_chg_since_load": 0.0,
+   "psg_now": null,
+   "buy_price": 96968.3717,
+   "sell_price": 129291.1623,
+   "to_buy_price": -0.8582,
+   "trend": "Giảm",
+   "T": -0.76,
+   "rsi14": 32.7238,
+   "rs60": -0.0211,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    7.4627
+   ]
+  },
+  {
+   "ticker": "BID",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 44.1,
+   "val_class": "RẺ",
+   "price": 30200.0,
+   "iv": 38863.5139,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 29350.0,
+   "upside_at_load": 0.3241,
+   "upside": 0.2869,
+   "price_chg_since_load": 0.029,
+   "psg_now": null,
+   "buy_price": 32386.2616,
+   "sell_price": 43181.6821,
+   "to_buy_price": -0.0675,
+   "trend": "Giảm",
+   "T": -0.92,
+   "rsi14": 36.5554,
+   "rs60": -0.0723,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    0.2869
+   ]
+  },
+  {
+   "ticker": "MSN",
+   "industry": "Food & Tobacco",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 43.5,
+   "val_class": "N/A",
+   "price": 67700.0,
+   "iv": -5114.481,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 68900.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0174,
+   "psg_now": null,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Đi ngang/Tích lũy",
+   "T": 0.0,
+   "rsi14": 36.7833,
+   "rs60": 0.1002,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "DCM",
+   "industry": "Chemicals",
+   "action_mkt": "CHỜ",
+   "total": 43.5,
+   "val_class": "RẺ",
+   "price": 30350.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 30450.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0033,
+   "psg_now": 0.6645,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.56,
+   "rsi14": 41.577,
+   "rs60": 0.0455,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "SHB",
+   "industry": "Banking Services",
+   "action_mkt": "CHỜ",
+   "total": 43.4,
+   "val_class": "RẺ",
+   "price": 10250.0,
+   "iv": 22585.2901,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 10200.0,
+   "upside_at_load": 1.2142,
+   "upside": 1.2034,
+   "price_chg_since_load": 0.0049,
+   "psg_now": null,
+   "buy_price": 18821.0751,
+   "sell_price": 25094.7668,
+   "to_buy_price": -0.4554,
+   "trend": "Giảm",
+   "T": -0.84,
+   "rsi14": 38.7323,
+   "rs60": -0.0462,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    1.2034
+   ]
+  },
+  {
+   "ticker": "DRC",
+   "industry": "Automobiles & Auto Parts",
+   "action_mkt": "CHỜ",
+   "total": 42.7,
+   "val_class": "RẺ",
+   "price": 8530.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 8370.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0191,
+   "psg_now": 0.3723,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.89,
+   "rsi14": 31.248,
+   "rs60": -0.0623,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "FPT",
+   "industry": "Software & IT Services",
+   "action_mkt": "CHỜ",
+   "total": 41.0,
+   "val_class": "RẺ",
+   "price": 46300.0,
+   "iv": 184831.5237,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 44600.0,
+   "upside_at_load": 3.1442,
+   "upside": 2.992,
+   "price_chg_since_load": 0.0381,
+   "psg_now": null,
+   "buy_price": 154026.2698,
+   "sell_price": 205368.3597,
+   "to_buy_price": -0.6994,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 39.6813,
+   "rs60": -0.1975,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    2.992
+   ]
+  },
+  {
+   "ticker": "PAN",
+   "industry": "Food & Tobacco",
+   "action_mkt": "CHỜ",
+   "total": 41.0,
+   "val_class": "RẺ",
+   "price": 15350.0,
+   "iv": 56018.8899,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 15050.0,
+   "upside_at_load": 2.7222,
+   "upside": 2.6494,
+   "price_chg_since_load": 0.0199,
+   "psg_now": null,
+   "buy_price": 46682.4083,
+   "sell_price": 62243.211,
+   "to_buy_price": -0.6712,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 31.4623,
+   "rs60": -0.1012,
+   "suspicious": true,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · Upside > 100%: KIỂM TRA lại mô hình định giá trước khi mua",
+   "upside_hist": [
+    2.6494
+   ]
+  },
+  {
+   "ticker": "PNJ",
+   "industry": "Textiles & Apparel",
+   "action_mkt": "CHỜ",
+   "total": 41.0,
+   "val_class": "RẺ",
+   "price": 12350.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 12100.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0207,
+   "psg_now": 0.1683,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 24.2122,
+   "rs60": -0.6542,
+   "suspicious": false,
+   "reason": "Thị trường XẤU: chưa giải ngân cổ phiếu mới (ETF vẫn DCA) · RSI 24 quá bán",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "VCB",
+   "industry": "Banking Services",
+   "action_mkt": "THEO DÕI",
+   "total": 38.4,
+   "val_class": "HỢP LÝ",
+   "price": 49700.0,
+   "iv": 57433.8303,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 49200.0,
+   "upside_at_load": 0.1674,
+   "upside": 0.1556,
+   "price_chg_since_load": 0.0102,
+   "psg_now": null,
+   "buy_price": 47861.5253,
+   "sell_price": 63815.367,
+   "to_buy_price": 0.0384,
+   "trend": "Giảm",
+   "T": -0.86,
+   "rsi14": 27.9289,
+   "rs60": -0.0539,
+   "suspicious": false,
+   "reason": "Upside chưa đủ biên an toàn (< 20%)",
+   "upside_hist": [
+    0.1556
+   ]
+  },
+  {
+   "ticker": "TCB",
+   "industry": "Banking Services",
+   "action_mkt": "THEO DÕI",
+   "total": 37.3,
+   "val_class": "HỢP LÝ",
+   "price": 20350.0,
+   "iv": 21165.9771,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 20150.0,
+   "upside_at_load": 0.0504,
+   "upside": 0.0401,
+   "price_chg_since_load": 0.0099,
+   "psg_now": null,
+   "buy_price": 17638.3142,
+   "sell_price": 23517.7523,
+   "to_buy_price": 0.1537,
+   "trend": "Giảm",
+   "T": -0.55,
+   "rsi14": 40.0304,
+   "rs60": 0.0501,
+   "suspicious": false,
+   "reason": "Upside chưa đủ biên an toàn (< 20%)",
+   "upside_hist": [
+    0.0401
+   ]
+  },
+  {
+   "ticker": "REE",
+   "industry": "Electrical Utilities & IPPs",
+   "action_mkt": "TRÁNH",
+   "total": 37.1,
+   "val_class": "ĐẮT",
+   "price": 44900.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 45250.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0077,
+   "psg_now": 1.2552,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Đi ngang/Tích lũy",
+   "T": 0.0,
+   "rsi14": 38.642,
+   "rs60": 0.1053,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "NHH",
+   "industry": "Chemicals",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 36.5,
+   "val_class": "N/A",
+   "price": 9300.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 9130.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0186,
+   "psg_now": -0.4334,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.47,
+   "rsi14": 43.5893,
+   "rs60": 0.075,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "VNM",
+   "industry": "Food & Tobacco",
+   "action_mkt": "THEO DÕI",
+   "total": 36.2,
+   "val_class": "HỢP LÝ",
+   "price": 54000.0,
+   "iv": 49832.4531,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 52500.0,
+   "upside_at_load": -0.0508,
+   "upside": -0.0772,
+   "price_chg_since_load": 0.0286,
+   "psg_now": null,
+   "buy_price": 41527.0443,
+   "sell_price": 55369.3923,
+   "to_buy_price": 0.3004,
+   "trend": "Đi ngang/Tích lũy",
+   "T": -0.23,
+   "rsi14": 51.515,
+   "rs60": 0.0223,
+   "suspicious": false,
+   "reason": "Upside chưa đủ biên an toàn (< 20%)",
+   "upside_hist": [
+    -0.0772
+   ]
+  },
+  {
+   "ticker": "PGV",
+   "industry": "Electrical Utilities & IPPs",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 34.7,
+   "val_class": "N/A",
+   "price": 19850.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 19550.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0153,
+   "psg_now": -0.1943,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.59,
+   "rsi14": 35.6677,
+   "rs60": 0.0376,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "POW",
+   "industry": "Electrical Utilities & IPPs",
+   "action_mkt": "TRÁNH",
+   "total": 33.5,
+   "val_class": "ĐẮT",
+   "price": 13300.0,
+   "iv": 4192.3099,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 13200.0,
+   "upside_at_load": -0.6824,
+   "upside": -0.6848,
+   "price_chg_since_load": 0.0076,
+   "psg_now": null,
+   "buy_price": 3493.5916,
+   "sell_price": 4658.1221,
+   "to_buy_price": 2.807,
+   "trend": "Tăng",
+   "T": 1.0,
+   "rsi14": 57.6624,
+   "rs60": 0.1606,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.6848
+   ]
+  },
+  {
+   "ticker": "GVR",
+   "industry": "Automobiles & Auto Parts",
+   "action_mkt": "THEO DÕI",
+   "total": 33.3,
+   "val_class": "HỢP LÝ",
+   "price": 27500.0,
+   "iv": 27837.6992,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 27700.0,
+   "upside_at_load": 0.005,
+   "upside": 0.0123,
+   "price_chg_since_load": -0.0072,
+   "psg_now": null,
+   "buy_price": 23198.0827,
+   "sell_price": 30930.7769,
+   "to_buy_price": 0.1854,
+   "trend": "Giảm",
+   "T": -0.72,
+   "rsi14": 39.6517,
+   "rs60": -0.0076,
+   "suspicious": false,
+   "reason": "Upside chưa đủ biên an toàn (< 20%)",
+   "upside_hist": [
+    0.0123
+   ]
+  },
+  {
+   "ticker": "PDR",
+   "industry": "Real Estate Operations",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 33.2,
+   "val_class": "N/A",
+   "price": 10900.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 11000.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0091,
+   "psg_now": -1.9812,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.69,
+   "rsi14": 36.2684,
+   "rs60": 0.0018,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "AAA",
+   "industry": "Containers & Packaging",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 32.9,
+   "val_class": "N/A",
+   "price": 6330.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 6300.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0048,
+   "psg_now": -0.018,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.71,
+   "rsi14": 27.2099,
+   "rs60": -0.0045,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "CSM",
+   "industry": "Automobiles & Auto Parts",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 29.7,
+   "val_class": "N/A",
+   "price": 10900.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 11250.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0311,
+   "psg_now": -0.0363,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -0.92,
+   "rsi14": 25.5238,
+   "rs60": -0.0741,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "DGC",
+   "industry": "Chemicals",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 28.5,
+   "val_class": "N/A",
+   "price": 30550.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 30000.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0183,
+   "psg_now": -0.128,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 34.7048,
+   "rs60": -0.1226,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "DPM",
+   "industry": "Chemicals",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 28.5,
+   "val_class": "N/A",
+   "price": 17950.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 18000.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": -0.0028,
+   "psg_now": -0.1922,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 30.4758,
+   "rs60": -0.1172,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "NVL",
+   "industry": "Real Estate Operations",
+   "action_mkt": "KHÔNG ĐÁNH GIÁ",
+   "total": 28.5,
+   "val_class": "N/A",
+   "price": 9890.0,
+   "iv": null,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 9390.0,
+   "upside_at_load": null,
+   "upside": null,
+   "price_chg_since_load": 0.0532,
+   "psg_now": -0.2184,
+   "buy_price": null,
+   "sell_price": null,
+   "to_buy_price": null,
+   "trend": "Giảm",
+   "T": -1.0,
+   "rsi14": 44.4306,
+   "rs60": -0.1437,
+   "suspicious": false,
+   "reason": "Thiếu giá trị nội tại / PSG hợp lệ",
+   "upside_hist": [
+    null
+   ]
+  },
+  {
+   "ticker": "VPB",
+   "industry": "Banking Services",
+   "action_mkt": "TRÁNH",
+   "total": 27.4,
+   "val_class": "ĐẮT",
+   "price": 20450.0,
+   "iv": 17400.9332,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 20050.0,
+   "upside_at_load": -0.1321,
+   "upside": -0.1491,
+   "price_chg_since_load": 0.02,
+   "psg_now": null,
+   "buy_price": 14500.7777,
+   "sell_price": 19334.3702,
+   "to_buy_price": 0.4103,
+   "trend": "Giảm",
+   "T": -0.58,
+   "rsi14": 36.8145,
+   "rs60": 0.0395,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.1491
+   ]
+  },
+  {
+   "ticker": "BVH",
+   "industry": "Insurance",
+   "action_mkt": "TRÁNH",
+   "total": 21.3,
+   "val_class": "ĐẮT",
+   "price": 58500.0,
+   "iv": 43923.1716,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 54700.0,
+   "upside_at_load": -0.197,
+   "upside": -0.2492,
+   "price_chg_since_load": 0.0695,
+   "psg_now": null,
+   "buy_price": 36602.643,
+   "sell_price": 48803.524,
+   "to_buy_price": 0.5982,
+   "trend": "Giảm",
+   "T": -0.65,
+   "rsi14": 40.8521,
+   "rs60": 0.0175,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.2492
+   ]
+  },
+  {
+   "ticker": "STB",
+   "industry": "Banking Services",
+   "action_mkt": "TRÁNH",
+   "total": 7.7,
+   "val_class": "ĐẮT",
+   "price": 68500.0,
+   "iv": 14769.7978,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 68900.0,
+   "upside_at_load": -0.7856,
+   "upside": -0.7844,
+   "price_chg_since_load": -0.0058,
+   "psg_now": null,
+   "buy_price": 12308.1648,
+   "sell_price": 16410.8864,
+   "to_buy_price": 4.5654,
+   "trend": "Giảm",
+   "T": -0.72,
+   "rsi14": 47.8502,
+   "rs60": -0.0064,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.7844
+   ]
+  },
+  {
+   "ticker": "OGC",
+   "industry": "Food & Tobacco",
+   "action_mkt": "TRÁNH",
+   "total": 6.5,
+   "val_class": "ĐẮT",
+   "price": 1880.0,
+   "iv": 224.2351,
+   "iv_quarter": "2026-Q4",
+   "iv_as_of": "2026-11-27",
+   "price_at_load": 1900.0,
+   "upside_at_load": -0.882,
+   "upside": -0.8807,
+   "price_chg_since_load": -0.0105,
+   "psg_now": null,
+   "buy_price": 186.8626,
+   "sell_price": 249.1501,
+   "to_buy_price": 9.0609,
+   "trend": "Giảm",
+   "T": -0.8,
+   "rsi14": 27.713,
+   "rs60": -0.033,
+   "suspicious": false,
+   "reason": "Giá đã vượt giá trị nội tại (upside < -10%)",
+   "upside_hist": [
+    -0.8807
+   ]
+  }
+ ]
+}
