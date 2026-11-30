@@ -1,6 +1,6 @@
 {
   "file": "phan tich dong tien_2026.xlsm",
-  "updated_at": "29/11/2026 23:30:52",
+  "updated_at": "30/11/2026 21:04:09",
   "months": {
     "April": {
       "stats": {
@@ -1936,10 +1936,10 @@
     "November": {
       "stats": {
         "vnindex_dau_thang": 1710.02,
-        "vnindex_cuoi_thang": 1653.9,
-        "tang_truong": -0.0328,
-        "tong_gtgd": 278709.87,
-        "avg_gtgd_20ng": 10719.61,
+        "vnindex_cuoi_thang": 1652.64,
+        "tang_truong": -0.0336,
+        "tong_gtgd": 233190.51,
+        "avg_gtgd_20ng": 11104.31,
         "tong_lenh_khop": null,
         "avg_lenh_20ng": null,
         "muc_do": null
@@ -1989,15 +1989,6 @@
           "low": 1713.46,
           "vol_kl": 862972400.0,
           "val_ty": 15214.75
-        },
-        {
-          "date": "06/11/2026",
-          "close": 1714.32,
-          "open": 1728.27,
-          "high": 1728.28,
-          "low": 1701.9,
-          "vol_kl": 560407400.0,
-          "val_ty": 10206.26
         },
         {
           "date": "07/11/2026",
@@ -2054,24 +2045,6 @@
           "val_ty": 9820.08
         },
         {
-          "date": "13/11/2026",
-          "close": 1736.89,
-          "open": 1733.71,
-          "high": 1753.01,
-          "low": 1733.71,
-          "vol_kl": 453072100.0,
-          "val_ty": 8566.75
-        },
-        {
-          "date": "14/11/2026",
-          "close": 1736.89,
-          "open": 1733.71,
-          "high": 1753.01,
-          "low": 1733.71,
-          "vol_kl": 453072100.0,
-          "val_ty": 8566.75
-        },
-        {
           "date": "15/11/2026",
           "close": 1736.89,
           "open": 1733.71,
@@ -2117,24 +2090,6 @@
           "val_ty": 10792.66
         },
         {
-          "date": "20/11/2026",
-          "close": 1697.14,
-          "open": 1680.15,
-          "high": 1698.19,
-          "low": 1671.78,
-          "vol_kl": 509993900.0,
-          "val_ty": 8742.41
-        },
-        {
-          "date": "21/11/2026",
-          "close": 1697.14,
-          "open": 1680.15,
-          "high": 1698.19,
-          "low": 1671.78,
-          "vol_kl": 509993900.0,
-          "val_ty": 8742.41
-        },
-        {
           "date": "22/11/2026",
           "close": 1697.14,
           "open": 1680.15,
@@ -2142,15 +2097,6 @@
           "low": 1671.78,
           "vol_kl": 509993900.0,
           "val_ty": 8742.41
-        },
-        {
-          "date": "23/11/2026",
-          "close": 1687.45,
-          "open": 1700.16,
-          "high": 1706.16,
-          "low": 1686.05,
-          "vol_kl": 476039300.0,
-          "val_ty": 8793.66
         },
         {
           "date": "24/11/2026",
@@ -2178,6 +2124,15 @@
           "low": 1639.23,
           "vol_kl": 537838800.0,
           "val_ty": 9277.05
+        },
+        {
+          "date": "29/11/2026",
+          "close": 1652.64,
+          "open": 1660.65,
+          "high": 1666.5,
+          "low": 1638.18,
+          "vol_kl": 357791500.0,
+          "val_ty": 8098.88
         }
       ],
       "khoi_ngoai": [
@@ -2252,20 +2207,6 @@
           "delta_gt": 0.0432
         },
         {
-          "date": "06/11/2026",
-          "kl_rong": -29190545.0,
-          "gt_rong": -806.8,
-          "kl_mua": 50544993.0,
-          "gt_mua": 1155.19,
-          "kl_ban": 79735538.0,
-          "gt_ban": 1961.99,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": -0.2588,
-          "xu_huong": "↓↓ Bán ròng tăng mạnh",
-          "delta_gt": -0.5224
-        },
-        {
           "date": "07/11/2026",
           "kl_rong": -29190545.0,
           "gt_rong": -806.8,
@@ -2277,7 +2218,7 @@
           "trang_thai": "Bán ròng",
           "cuong_do": -0.2588,
           "xu_huong": "↓↓ Bán ròng tăng mạnh",
-          "delta_gt": 0.0
+          "delta_gt": -0.5224
         },
         {
           "date": "08/11/2026",
@@ -2350,34 +2291,6 @@
           "delta_gt": 0.2427
         },
         {
-          "date": "13/11/2026",
-          "kl_rong": -6154664.0,
-          "gt_rong": 20.67,
-          "kl_mua": 46496906.0,
-          "gt_mua": 1416.55,
-          "kl_ban": 52651570.0,
-          "gt_ban": 1395.88,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": 0.0073,
-          "xu_huong": "→ Trung lập",
-          "delta_gt": -0.1948
-        },
-        {
-          "date": "14/11/2026",
-          "kl_rong": -6154664.0,
-          "gt_rong": 20.67,
-          "kl_mua": 46496906.0,
-          "gt_mua": 1416.55,
-          "kl_ban": 52651570.0,
-          "gt_ban": 1395.88,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": 0.0073,
-          "xu_huong": "→ Trung lập",
-          "delta_gt": 0.0
-        },
-        {
           "date": "15/11/2026",
           "kl_rong": -6154664.0,
           "gt_rong": 20.67,
@@ -2389,7 +2302,7 @@
           "trang_thai": "Bán ròng",
           "cuong_do": 0.0073,
           "xu_huong": "→ Trung lập",
-          "delta_gt": 0.0
+          "delta_gt": -0.1948
         },
         {
           "date": "16/11/2026",
@@ -2448,7 +2361,7 @@
           "delta_gt": 0.2604
         },
         {
-          "date": "20/11/2026",
+          "date": "22/11/2026",
           "kl_rong": -19101976.0,
           "gt_rong": -419.3,
           "kl_mua": 56409146.0,
@@ -2462,48 +2375,6 @@
           "delta_gt": 0.0369
         },
         {
-          "date": "21/11/2026",
-          "kl_rong": -19101976.0,
-          "gt_rong": -419.3,
-          "kl_mua": 56409146.0,
-          "gt_mua": 1464.44,
-          "kl_ban": 75511122.0,
-          "gt_ban": 1883.73,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": -0.1252,
-          "xu_huong": "↓ Bán ròng tăng",
-          "delta_gt": 0.0
-        },
-        {
-          "date": "22/11/2026",
-          "kl_rong": -19101976.0,
-          "gt_rong": -419.3,
-          "kl_mua": 56409146.0,
-          "gt_mua": 1464.44,
-          "kl_ban": 75511122.0,
-          "gt_ban": 1883.73,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": -0.1252,
-          "xu_huong": "↓ Bán ròng tăng",
-          "delta_gt": 0.0
-        },
-        {
-          "date": "23/11/2026",
-          "kl_rong": -59647111.0,
-          "gt_rong": -5674.86,
-          "kl_mua": 50401147.0,
-          "gt_mua": 1465.32,
-          "kl_ban": 110048258.0,
-          "gt_ban": 7140.18,
-          "pct_chg": null,
-          "trang_thai": "Bán ròng",
-          "cuong_do": -0.6594,
-          "xu_huong": "↓↓ Bán ròng tăng mạnh",
-          "delta_gt": 0.0006
-        },
-        {
           "date": "24/11/2026",
           "kl_rong": -59647111.0,
           "gt_rong": -5674.86,
@@ -2515,7 +2386,7 @@
           "trang_thai": "Bán ròng",
           "cuong_do": -0.6594,
           "xu_huong": "↓↓ Bán ròng tăng mạnh",
-          "delta_gt": 0.0
+          "delta_gt": 0.0006
         },
         {
           "date": "25/11/2026",
@@ -2544,13 +2415,27 @@
           "cuong_do": 0.1708,
           "xu_huong": "↑↑ Mua ròng tăng mạnh",
           "delta_gt": -0.0423
+        },
+        {
+          "date": "29/11/2026",
+          "kl_rong": -2103800.0,
+          "gt_rong": -250.77,
+          "kl_mua": 45093600.0,
+          "gt_mua": 1225.6,
+          "kl_ban": 47197400.0,
+          "gt_ban": 1476.37,
+          "pct_chg": null,
+          "trang_thai": "Bán ròng",
+          "cuong_do": -0.0928,
+          "xu_huong": "↓ Bán ròng tăng",
+          "delta_gt": -0.364
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -341970429.0,
-        "tb_kl_rong": -13152708.8077,
-        "tong_gt_rong": -18768.2,
-        "tb_gt_rong": -721.8538
+        "tong_kl_rong": -204723293.0,
+        "tb_kl_rong": -9748728.2381,
+        "tong_gt_rong": -11740.05,
+        "tb_gt_rong": -559.05
       },
       "dat_lenh": [
         {
@@ -2614,19 +2499,6 @@
           "kl_ban": 1597484235.0,
           "kltb_ban": 4346.0,
           "kl_rong": 50015711.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
-          "date": "06/11/2026",
-          "sl_mua": 360239.0,
-          "kl_mua": 1097048433.0,
-          "kltb_mua": 3045.0,
-          "sl_ban": 290133.0,
-          "kl_ban": 1176795733.0,
-          "kltb_ban": 4056.0,
-          "kl_rong": -79747300.0,
           "xu_huong": null,
           "pct_du": null,
           "pct_kltb": null
@@ -2710,32 +2582,6 @@
           "pct_kltb": null
         },
         {
-          "date": "13/11/2026",
-          "sl_mua": 310774.0,
-          "kl_mua": 859050908.0,
-          "kltb_mua": 2764.0,
-          "sl_ban": 250546.0,
-          "kl_ban": 1009136051.0,
-          "kltb_ban": 4028.0,
-          "kl_rong": -150085143.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
-          "date": "14/11/2026",
-          "sl_mua": 310774.0,
-          "kl_mua": 859050908.0,
-          "kltb_mua": 2764.0,
-          "sl_ban": 250546.0,
-          "kl_ban": 1009136051.0,
-          "kltb_ban": 4028.0,
-          "kl_rong": -150085143.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
           "date": "15/11/2026",
           "sl_mua": 310774.0,
           "kl_mua": 859050908.0,
@@ -2801,32 +2647,6 @@
           "pct_kltb": null
         },
         {
-          "date": "20/11/2026",
-          "sl_mua": 321359.0,
-          "kl_mua": 1001913458.0,
-          "kltb_mua": 3118.0,
-          "sl_ban": 251644.0,
-          "kl_ban": 1014750307.0,
-          "kltb_ban": 4032.0,
-          "kl_rong": -12836849.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
-          "date": "21/11/2026",
-          "sl_mua": 321359.0,
-          "kl_mua": 1001913458.0,
-          "kltb_mua": 3118.0,
-          "sl_ban": 251644.0,
-          "kl_ban": 1014750307.0,
-          "kltb_ban": 4032.0,
-          "kl_rong": -12836849.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
           "date": "22/11/2026",
           "sl_mua": 321359.0,
           "kl_mua": 1001913458.0,
@@ -2835,19 +2655,6 @@
           "kl_ban": 1014750307.0,
           "kltb_ban": 4032.0,
           "kl_rong": -12836849.0,
-          "xu_huong": null,
-          "pct_du": null,
-          "pct_kltb": null
-        },
-        {
-          "date": "23/11/2026",
-          "sl_mua": 285808.0,
-          "kl_mua": 829864697.0,
-          "kltb_mua": 2904.0,
-          "sl_ban": 239398.0,
-          "kl_ban": 1071464976.0,
-          "kltb_ban": 4476.0,
-          "kl_rong": -241600279.0,
           "xu_huong": null,
           "pct_du": null,
           "pct_kltb": null
@@ -2887,6 +2694,19 @@
           "kl_ban": 936387919.0,
           "kltb_ban": 3896.0,
           "kl_rong": 98088959.0,
+          "xu_huong": null,
+          "pct_du": null,
+          "pct_kltb": null
+        },
+        {
+          "date": "29/11/2026",
+          "sl_mua": 0.0,
+          "kl_mua": 0.0,
+          "kltb_mua": 0.0,
+          "sl_ban": 0.0,
+          "kl_ban": 0.0,
+          "kltb_ban": 0.0,
+          "kl_rong": null,
           "xu_huong": null,
           "pct_du": null,
           "pct_kltb": null
@@ -2941,16 +2761,6 @@
           "gt_ban": 669.18,
           "kl_rong": 24468756.0,
           "gt_rong": 278.47,
-          "delta": null
-        },
-        {
-          "date": "06/11/2026",
-          "kl_mua": 15815900.0,
-          "gt_mua": 378.21,
-          "kl_ban": 27507192.0,
-          "gt_ban": 826.13,
-          "kl_rong": -11691292.0,
-          "gt_rong": -447.92,
           "delta": null
         },
         {
@@ -3014,26 +2824,6 @@
           "delta": null
         },
         {
-          "date": "13/11/2026",
-          "kl_mua": 6501970.0,
-          "gt_mua": 191.11,
-          "kl_ban": 6936655.0,
-          "gt_ban": 224.78,
-          "kl_rong": -434685.0,
-          "gt_rong": -33.67,
-          "delta": null
-        },
-        {
-          "date": "14/11/2026",
-          "kl_mua": 6501970.0,
-          "gt_mua": 191.11,
-          "kl_ban": 6936655.0,
-          "gt_ban": 224.78,
-          "kl_rong": -434685.0,
-          "gt_rong": -33.67,
-          "delta": null
-        },
-        {
           "date": "15/11/2026",
           "kl_mua": 6501970.0,
           "gt_mua": 191.11,
@@ -3084,26 +2874,6 @@
           "delta": null
         },
         {
-          "date": "20/11/2026",
-          "kl_mua": 28844394.0,
-          "gt_mua": 874.62,
-          "kl_ban": 23202400.0,
-          "gt_ban": 517.11,
-          "kl_rong": 5641994.0,
-          "gt_rong": 357.51,
-          "delta": null
-        },
-        {
-          "date": "21/11/2026",
-          "kl_mua": 28844394.0,
-          "gt_mua": 874.62,
-          "kl_ban": 23202400.0,
-          "gt_ban": 517.11,
-          "kl_rong": 5641994.0,
-          "gt_rong": 357.51,
-          "delta": null
-        },
-        {
           "date": "22/11/2026",
           "kl_mua": 28844394.0,
           "gt_mua": 874.62,
@@ -3111,16 +2881,6 @@
           "gt_ban": 517.11,
           "kl_rong": 5641994.0,
           "gt_rong": 357.51,
-          "delta": null
-        },
-        {
-          "date": "23/11/2026",
-          "kl_mua": 28642360.0,
-          "gt_mua": 701.37,
-          "kl_ban": 15854583.0,
-          "gt_ban": 466.99,
-          "kl_rong": 12787777.0,
-          "gt_rong": 234.39,
           "delta": null
         },
         {
@@ -3151,6 +2911,16 @@
           "gt_ban": 511.65,
           "kl_rong": -2498494.0,
           "gt_rong": -65.91,
+          "delta": null
+        },
+        {
+          "date": "29/11/2026",
+          "kl_mua": 14017853.0,
+          "gt_mua": 378.05,
+          "kl_ban": 15613951.0,
+          "gt_ban": 516.22,
+          "kl_rong": -1596098.0,
+          "gt_rong": -138.16,
           "delta": null
         }
       ],
