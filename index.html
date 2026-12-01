@@ -2,160 +2,115 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>VN-Index · Phân tích dòng tiền 2026</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VNINDEX — Phân Tích Dòng Tiền 2026</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <style>
-/* ================= THEME "Violet Fintech" (30/11/2026) — font Aptos ================= */
-:root{
-  --font:"Aptos","Aptos Display","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-  --ink:#1c1233;--ink2:#4b4366;--muted:#8a83a3;--line:#ece8f5;--bg:#f6f4fb;--card:#ffffff;
-  --v1:#2a0b5c;--v2:#5b1ab8;--v3:#8b2cf5;--m1:#d21f9b;--m2:#ff4fb6;
-  --grad:linear-gradient(120deg,#1d0a3d 0%,#4a1496 42%,#9b16b8 78%,#d21f9b 100%);
-  --grad2:linear-gradient(135deg,#7b2ff7 0%,#d21f9b 100%);
-  --up:#10a37f;--up-bg:#e6f7f1;--down:#e5385c;--down-bg:#fdecef;--amber:#f59e0b;
-  --r:16px;--sh:0 1px 2px rgba(28,18,51,.05),0 10px 30px -12px rgba(74,20,150,.18);
-}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--font);font-size:14px;background:var(--bg);color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
-::selection{background:#e9d8ff}
+body{font-family:Tahoma,Arial,sans-serif;font-size:13px;background:#eef0f3;color:#1a1a18;min-height:100vh}
 
 /* HEADER */
-.hdr{background:var(--grad);color:#fff;padding:22px 32px 64px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;position:relative;overflow:hidden}
-.hdr::before{content:"";position:absolute;right:-120px;top:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,79,182,.45),transparent 65%);pointer-events:none}
-.hdr::after{content:"";position:absolute;left:30%;bottom:-220px;width:520px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(139,44,245,.35),transparent 70%);pointer-events:none}
-.hdr>div{position:relative;z-index:1}
-.brand{display:flex;align-items:center;gap:14px}
-.logo{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;backdrop-filter:blur(6px)}
-.logo svg{width:24px;height:24px}
-.hdr-kicker{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;opacity:.75;font-weight:600}
-.hdr-title{font-size:26px;font-weight:800;letter-spacing:-.4px;line-height:1.15;margin-top:2px}
-.hdr-title em{font-style:normal;background:linear-gradient(90deg,#fff,#ffc1e6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hdr-sub{font-size:12.5px;opacity:.78;margin-top:6px}
+.hdr{background:#1a2744;color:#fff;padding:13px 24px;display:flex;align-items:center;justify-content:space-between}
+.hdr-title{font-size:17px;font-weight:700;letter-spacing:.3px}
+.hdr-sub{font-size:11px;opacity:.6;margin-top:2px}
 .hdr-r{display:flex;align-items:center;gap:10px}
-.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:7px 12px;border-radius:999px;font-size:12px}
-#sdot{width:8px;height:8px;border-radius:50%;background:#fbbf24;display:inline-block;box-shadow:0 0 0 3px rgba(251,191,36,.25)}
-#sdot.ok{background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}#sdot.err{background:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.25)}
-#stxt{color:#fff;opacity:.9}
-.btn{background:#fff;border:0;color:var(--v2);padding:8px 16px;border-radius:999px;cursor:pointer;font-size:12.5px;font-weight:700;font-family:inherit;box-shadow:0 6px 18px -6px rgba(0,0,0,.35);transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
+#sdot{width:9px;height:9px;border-radius:50%;background:#f0a500;display:inline-block}
+#sdot.ok{background:#22c55e}#sdot.err{background:#ef4444}
+#stxt{font-size:11px;opacity:.8;color:#fff}
+.btn{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);color:#fff;padding:5px 13px;border-radius:5px;cursor:pointer;font-size:12px;font-family:inherit}
+.btn:hover{background:rgba(255,255,255,.22)}
 
-/* NAV (pill tabs, nổi trên header) */
-.nav{position:sticky;top:0;z-index:20;margin:-40px auto 0;max-width:1440px;padding:0 24px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
-.nav{background:transparent}
-.nav-inner{display:flex}
-.ntab{padding:10px 16px;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink2);white-space:nowrap;border-radius:999px;background:#fff;box-shadow:var(--sh);transition:all .15s;border:1px solid var(--line)}
-.ntab:hover{color:var(--v2);border-color:#d9c8fb}
-.ntab.active{background:var(--grad2);color:#fff;border-color:transparent;box-shadow:0 8px 22px -8px rgba(210,31,155,.6)}
+/* NAV TABS */
+.nav{background:#fff;border-bottom:2px solid #dde2ea;padding:0 24px;display:flex;gap:0;overflow-x:auto}
+.ntab{padding:11px 18px;cursor:pointer;font-size:12.5px;font-weight:600;color:#7a8494;border-bottom:3px solid transparent;white-space:nowrap;transition:all .15s;margin-bottom:-2px}
+.ntab:hover{color:#1a2744}
+.ntab.active{color:#1a2744;border-bottom-color:#2a78d6}
 
-/* SECTION TABS */
-.stabs{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap}
-.stab{padding:7px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:12.5px;color:var(--ink2);background:#fff;font-family:inherit;font-weight:600;transition:all .15s}
-.stab:hover{border-color:#cdb5fb;color:var(--v2)}
-.stab.active{background:#f1e9ff;border-color:#cdb5fb;color:var(--v2)}
-.ssec{display:none}.ssec.active{display:block;animation:fade .25s ease}
-@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+/* SECTION TABS (inside each month) */
+.stabs{display:flex;gap:4px;margin-bottom:16px;flex-wrap:wrap}
+.stab{padding:6px 14px;border:1px solid #ccc;border-radius:20px;cursor:pointer;font-size:11.5px;color:#666;background:#fff;font-family:inherit}
+.stab:hover{border-color:#2a78d6;color:#2a78d6}
+.stab.active{background:#2a78d6;border-color:#2a78d6;color:#fff}
+.ssec{display:none}.ssec.active{display:block}
 
 /* LAYOUT */
-.wrap{padding:22px 24px 40px;max-width:1440px;margin:0 auto}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:16px}
-.row1{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:16px}
-.row1>*,.row2>*,.row3>*{min-width:0}
+.wrap{padding:18px 24px;max-width:1440px;margin:0 auto}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:14px}
+.row1{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:14px}
 
 /* CARDS */
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--sh)}
-.card-title{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px;letter-spacing:-.1px}
-.card-sub{font-size:12px;color:var(--muted);margin-bottom:14px}
+.card{background:#fff;border:1px solid #dde2ea;border-radius:10px;padding:16px 18px}
+.card-title{font-size:12.5px;font-weight:700;color:#1a2744;margin-bottom:3px}
+.card-sub{font-size:11px;color:#9aa3ae;margin-bottom:12px}
 
 /* KPI */
-.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 18px;box-shadow:var(--sh);position:relative;overflow:hidden}
-.kpi::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--grad2)}
-.kpi-lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px;font-weight:600}
-.kpi-val{font-size:24px;font-weight:800;color:var(--ink);line-height:1.1;letter-spacing:-.3px}
-.kpi-sub{font-size:11.5px;margin-top:4px;font-weight:600}
-.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}.warn{color:var(--amber)}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid #dde2ea;border-radius:9px;padding:13px 16px}
+.kpi-lbl{font-size:10.5px;color:#9aa3ae;text-transform:uppercase;letter-spacing:.4px;margin-bottom:5px}
+.kpi-val{font-size:21px;font-weight:700;color:#1a2744;line-height:1.1}
+.kpi-sub{font-size:11px;margin-top:4px;font-weight:600}
+.up{color:#16a34a}.down{color:#dc2626}.flat{color:#888}.warn{color:#d97706}
 
 /* TABLE */
-.tbl-wrap{overflow-x:auto;margin-top:4px;border-radius:12px;border:1px solid var(--line)}
-table{width:100%;border-collapse:collapse;font-size:12.5px}
-thead th{background:#f4effd;color:#3d1785;padding:10px 12px;text-align:center;font-weight:700;white-space:nowrap;border-bottom:1px solid #e4dafa;position:sticky;top:0}
-thead th.sub{background:#ebe2fc;font-weight:600}
-tbody tr{transition:background .12s}
-tbody tr:nth-child(even){background:#fbfaff}
-tbody tr:hover{background:#f6f0ff}
-tbody td{padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right;color:var(--ink2)}
-tbody td:first-child{text-align:center;color:var(--ink);font-weight:600}
-td.up{color:var(--up);font-weight:700}td.down{color:var(--down);font-weight:700}
-td.mu{background:var(--down-bg)}td.mua{background:var(--up-bg)}
+.tbl-wrap{overflow-x:auto;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+thead th{background:#1a2744;color:#fff;padding:7px 10px;text-align:center;font-weight:600;white-space:nowrap}
+thead th.sub{background:#2e3f66;font-weight:500}
+tbody tr:nth-child(even){background:#f6f8fb}
+tbody td{padding:6px 10px;border-bottom:1px solid #eef0f3;white-space:nowrap;text-align:right}
+tbody td:first-child{text-align:center;color:#555}
+td.up{color:#16a34a;font-weight:700}td.down{color:#dc2626;font-weight:700}
+td.mu{background:#fff0f0}td.mua{background:#f0fff4}
 
-/* BADGES */
-.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700}
-.b-buy{background:var(--up-bg);color:#0b7a5e}.b-sell{background:var(--down-bg);color:#b4223f}.b-flat{background:#fff6e0;color:#9a5b00}
-.xh-buy2,.xh-buy1,.xh-sell2,.xh-sell1,.xh-flat,.xh-apl{padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;display:inline-block}
-.xh-buy2{background:var(--up);color:#fff}.xh-buy1{background:var(--up-bg);color:#0b7a5e}
-.xh-sell2{background:var(--down);color:#fff}.xh-sell1{background:var(--down-bg);color:#b4223f}
-.xh-flat{background:#f0eef5;color:var(--ink2);font-weight:600}.xh-apl{background:#fff4dc;color:#9a5b00}
-.md-strong,.md-normal,.md-side{padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;color:#fff}
-.md-strong{background:var(--up)}.md-normal{background:var(--v3)}.md-side{background:var(--amber)}
+/* TRANG THAI BADGE */
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10.5px;font-weight:700}
+.b-buy{background:#dcfce7;color:#166534}
+.b-sell{background:#fee2e2;color:#991b1b}
+.b-flat{background:#fef9c3;color:#713f12}
+
+/* XU HUONG */
+.xh-buy2{background:#16a34a;color:#fff;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:700}
+.xh-buy1{background:#86efac;color:#166534;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:600}
+.xh-sell2{background:#dc2626;color:#fff;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:700}
+.xh-sell1{background:#fca5a5;color:#991b1b;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:600}
+.xh-flat{background:#e5e7eb;color:#374151;padding:2px 7px;border-radius:4px;font-size:10px}
+.xh-apl{background:#fef3c7;color:#92400e;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:600}
 
 /* CHART */
 .ch-wrap{position:relative;width:100%}
-.legend{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px;font-size:12px;color:var(--ink2)}
-.legend span{display:flex;align-items:center;gap:6px}
-.ld{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;font-size:11px;color:#555}
+.legend span{display:flex;align-items:center;gap:5px}
+.ld{width:10px;height:10px;border-radius:2px;flex-shrink:0}
+
+/* MỨC ĐỘ BADGE */
+.md-strong{background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700}
+.md-normal{background:#2a78d6;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700}
+.md-side{background:#d97706;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700}
 
 /* LOADING / ERROR */
-.loading{text-align:center;padding:80px 20px;color:var(--muted)}
-.spinner{width:34px;height:34px;border:3px solid #eadcff;border-top-color:var(--m1);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 14px}
+.loading{text-align:center;padding:60px 20px;color:#aaa}
+.spinner{width:30px;height:30px;border:3px solid #e5e7eb;border-top-color:#2a78d6;border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 12px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.err-box{background:#fff;border:1px solid #f6c3cf;border-radius:var(--r);padding:28px;text-align:center;color:var(--down);box-shadow:var(--sh)}
-.err-box h3{margin-bottom:8px}.err-box p{font-size:12.5px;color:var(--muted);line-height:1.7}
-.err-box .btn{color:var(--down)}
-.mono{font-family:Consolas,monospace;background:#f4effd;color:#3d1785;padding:1px 6px;border-radius:4px}
-.page{display:none}.page.active{display:block;animation:fade .25s ease}
-.foot{max-width:1440px;margin:0 auto;padding:0 24px 30px;color:var(--muted);font-size:11.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.err-box{background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:24px;text-align:center;color:#dc2626}
+.err-box h3{margin-bottom:8px}
+.err-box p{font-size:11.5px;color:#888;line-height:1.7}
+.mono{font-family:monospace;background:#fee2e2;padding:1px 5px;border-radius:3px}
 
-/* SENTIMENT TAB */
-.sv-box{border:1px solid var(--line);border-left:6px solid var(--v3);background:#fff;border-radius:var(--r);padding:16px 20px;margin-bottom:16px;box-shadow:var(--sh)}
-.sv-box b{font-size:15px;line-height:1.5}.sv-note{color:var(--down);font-size:12.5px;margin-top:6px;font-weight:600}
-.sv-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
-.sv-tbl th{background:#f4effd;color:#3d1785;padding:9px 8px;position:sticky;top:0;white-space:nowrap;font-weight:700;border-bottom:1px solid #e4dafa;z-index:1}
-.sv-tbl td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right;white-space:nowrap;color:var(--ink2)}
-.sv-tbl td.l{text-align:left}.sv-tbl tr:hover td{background:#f8f3ff}
-.sv-act{font-weight:700;padding:3px 10px;border-radius:999px;display:inline-block;font-size:11.5px}
-.sv-buy{background:var(--up-bg);color:#0b7a5e}.sv-sell{background:var(--down-bg);color:#b4223f}
-.sv-wait{background:#f0eef5;color:var(--ink2)}.sv-hold{background:#ece4ff;color:#4a1496}
-.sv-warn{background:#fff3a6!important;color:#d0021b!important;font-weight:800}
-.sv-bar{position:relative;height:10px;background:#f1eef8;width:180px;display:inline-block;vertical-align:middle;border-radius:999px;overflow:hidden}
-.sv-bar i{position:absolute;top:0;height:100%;border-radius:999px}.sv-bar s{position:absolute;left:50%;width:2px;height:100%;background:#c9c1dc}
-.sv-flt{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-.nw summary{cursor:pointer;list-style:none;white-space:nowrap}.nw summary::-webkit-details-marker{display:none}
-.nw[open]{min-width:360px;white-space:normal}.nw-c{font-size:11px;color:var(--muted)}
-.nw-it{font-size:11.5px;line-height:1.45;margin-top:5px;white-space:normal;color:var(--ink2)}.nw-it a{color:var(--v2);text-decoration:none}.nw-it a:hover{text-decoration:underline}
-.nw-s{font-weight:800;display:inline-block;min-width:26px}.nw-d{color:var(--muted);font-size:10.5px}
-.nw-sev{background:#fff3a6;color:#d0021b;font-weight:700;font-size:11.5px;padding:4px 6px;border-radius:6px;margin-top:5px;white-space:normal}
-
-@media(max-width:820px){.row2,.row3{grid-template-columns:1fr}.wrap{padding:14px}.hdr{padding:18px 16px 56px;flex-direction:column}.hdr-title{font-size:21px}.nav{padding:0 14px}}
+.page{display:none}.page.active{display:block}
+@media(max-width:720px){.row2,.row3{grid-template-columns:1fr}.wrap{padding:10px 12px}}
 </style>
 </head>
 <body>
 
 <!-- HEADER -->
 <div class="hdr">
-  <div class="brand">
-    <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
-    <div>
-      <div class="hdr-kicker">Market Intelligence · VN-Index</div>
-      <div class="hdr-title">Phân tích <em>dòng tiền</em> 2026</div>
-      <div class="hdr-sub" id="finfo">Đang kết nối...</div>
-    </div>
+  <div>
+    <div class="hdr-title">📊 VNINDEX — Phân Tích Dòng Tiền 2026</div>
+    <div class="hdr-sub" id="finfo">Đang kết nối...</div>
   </div>
   <div class="hdr-r">
-    <span class="chip"><span id="sdot"></span><span id="stxt">...</span></span>
+    <span id="sdot"></span>
+    <span id="stxt">...</span>
     <button class="btn" onclick="fetchData()">↻ Làm mới</button>
   </div>
 </div>
@@ -195,7 +150,7 @@ td.mu{background:var(--down-bg)}td.mua{background:var(--up-bg)}
       <div class="row1">
         <div class="card">
           <div class="card-title">Bảng tổng hợp theo tháng</div>
-          <div class="card-sub">Các chỉ tiêu chính theo tháng — tính từ dữ liệu CafeF</div>
+          <div class="card-sub">Các chỉ tiêu chính — trích từ sheet Tong hop</div>
           <div class="tbl-wrap"><table id="tbl-summary">
             <thead><tr id="th-summary"></tr></thead>
             <tbody id="tb-summary"></tbody>
@@ -210,18 +165,10 @@ td.mu{background:var(--down-bg)}td.mua{background:var(--up-bg)}
   </div><!-- /app -->
   <div id="err-area" style="display:none"></div>
 </div>
-<div class="foot"><span>Nguồn: CafeF · Tự động cập nhật sau mỗi phiên</span><span>Thông tin tham khảo, không phải khuyến nghị đầu tư</span></div>
 
 <script>
 const API = './data.json';
-const PALETTE = ['#7b2ff7','#d21f9b','#2f6bff','#10a37f','#f59e0b','#a855f7','#ec4899','#06b6d4','#8b5cf6','#e5385c','#14b8a6','#f97316'];
-if(window.Chart){
-  Chart.defaults.font.family='Aptos,"Aptos Display","Segoe UI Variable Text","Segoe UI",system-ui,Arial,sans-serif';
-  Chart.defaults.font.size=11.5; Chart.defaults.color='#6f6788';
-  Chart.defaults.plugins.tooltip.backgroundColor='#1d0a3d'; Chart.defaults.plugins.tooltip.padding=10;
-  Chart.defaults.plugins.tooltip.cornerRadius=10; Chart.defaults.plugins.tooltip.titleFont={weight:'700'};
-  Chart.defaults.plugins.legend.labels.usePointStyle=true; Chart.defaults.plugins.legend.labels.boxWidth=8;
-}
+const PALETTE = ['#2a78d6','#1baf7a','#eda100','#a855f7','#ef4444','#06b6d4','#f59e0b','#10b981','#6366f1','#ec4899','#14b8a6','#f97316'];
 const MONTH_VI = {January:'Tháng 1',February:'Tháng 2',March:'Tháng 3',April:'Tháng 4',May:'Tháng 5',June:'Tháng 6',July:'Tháng 7',August:'Tháng 8',September:'Tháng 9',October:'Tháng 10',November:'Tháng 11',December:'Tháng 12'};
 const MONTH_ORDER = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 let MONTHS = [], MC = {}, ML = {}, CI = {}, GD = null;
@@ -242,8 +189,8 @@ function mkLine(id,labels,datasets,h=260){
     responsive:true,maintainAspectRatio:false,
     interaction:{mode:'index',intersect:false},
     plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${ctx.parsed.y!=null?ctx.parsed.y.toLocaleString('vi-VN',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}`}}},
-    scales:{x:{ticks:{font:{size:10.5},color:'#8a83a3',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{color:'#f1eef8'}},
-            y:{ticks:{font:{size:10.5},color:'#8a83a3',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f1eef8'}}}
+    scales:{x:{ticks:{font:{size:10.5},color:'#888',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{color:'#f0efec'}},
+            y:{ticks:{font:{size:10.5},color:'#888',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f0efec'}}}
   }});
 }
 
@@ -252,18 +199,18 @@ function mkBar(id,labels,dataset,color,h=200,diverge=false){
   const c=document.getElementById(id);if(!c)return;
   c.parentElement.style.height=h+'px';
   const colors = diverge
-    ? dataset.data.map(v=>v>=0?'#10a37fcc':'#e5385ccc')
+    ? dataset.data.map(v=>v>=0?'#16a34a99':'#dc262699')
     : dataset.data.map(()=>color+'bb');
   CI[id]=new Chart(c,{type:'bar',data:{labels,datasets:[{
     label:dataset.label,data:dataset.data,
-    backgroundColor:colors,borderColor:diverge?dataset.data.map(v=>v>=0?'#10a37f':'#e5385c'):[color],
-    borderWidth:1,borderRadius:6,borderSkipped:false
+    backgroundColor:colors,borderColor:diverge?dataset.data.map(v=>v>=0?'#16a34a':'#dc2626'):[color],
+    borderWidth:1,borderRadius:4,borderSkipped:false
   }]},options:{
     responsive:true,maintainAspectRatio:false,
     plugins:{legend:{display:false}},
     scales:{
-      x:{ticks:{font:{size:10.5},color:'#8a83a3',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{display:false}},
-      y:{ticks:{font:{size:10.5},color:'#8a83a3',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f1eef8'},
+      x:{ticks:{font:{size:10.5},color:'#888',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{display:false}},
+      y:{ticks:{font:{size:10.5},color:'#888',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f0efec'},
          min:diverge?undefined:undefined}
     }
   }});
@@ -311,7 +258,6 @@ async function fetchData(){
     document.getElementById('finfo').textContent=`${data.file} | Cập nhật: ${data.updated_at}`;
     dot.className='ok'; stxt.textContent='Kết nối OK';
     renderAll(data);
-    loadSentiment();
     document.getElementById('loading').style.display='none';
     document.getElementById('app').style.display='block';
   }catch(e){
@@ -382,20 +328,20 @@ function renderSummary(data){
   mkBar('ch-sum-growth',
     MONTHS.map(m=>ML[m]),
     {label:'% tăng trưởng', data: MONTHS.map(m=>{const s=data.months[m]?.stats||{};return s.tang_truong?+(s.tang_truong*100).toFixed(2):0;})},
-    '#7b2ff7', 220, true);
+    '#2a78d6', 200, true);
 
   // Chart GTGD
   mkBar('ch-sum-gtgd',
     MONTHS.map(m=>ML[m]),
     {label:'GT TB/phiên (1000 tỷ)', data: MONTHS.map(m=>{const s=data.months[m]?.stats||{};return s.avg_gtgd_20ng?+s.avg_gtgd_20ng.toFixed(2):0;})},
-    '#7b2ff7', 210);
+    '#1baf7a', 190);
 
   // Chart NN ròng
   const nnVals = MONTHS.map(m=>{const s=data.months[m]?.nn_summary||{};return s.tong_gt_rong?+s.tong_gt_rong.toFixed(1):0;});
   mkBar('ch-sum-nn',
     MONTHS.map(m=>ML[m]),
     {label:'GT ròng Khối Ngoại (tỷ)', data:nnVals},
-    '#d21f9b',210,true);
+    '#eda100',190,true);
 
   // Bảng tổng hợp
   if(data.tong_hop){
@@ -403,9 +349,9 @@ function renderSummary(data){
     const thEl = document.getElementById('th-summary');
     thEl.innerHTML = hdr.map(h=>`<th>${h}</th>`).join('');
     const MONTH_NAMES = {
-      'Month 1':'Tháng 1','Month 2':'Tháng 2','Month 3':'Tháng 3','Month 4':'Tháng 4',
-      'Month 5':'Tháng 5','Month 6':'Tháng 6','Month 7':'Tháng 7','Month 8':'Tháng 8',
-      'Month 9':'Tháng 9','Month 10':'Tháng 10','Month 11':'Tháng 11','Month 12':'Tháng 12'
+      'Month 1':'T1','Month 2':'T2','Month 3':'T3','Month 4':'Tháng 4',
+      'Month 5':'Tháng 5','Month 6':'Tháng 6','Month 7':'T7','Month 8':'T8',
+      'Month 9':'T9','Month 10':'T10','Month 11':'T11','Month 12':'T12'
     };
     document.getElementById('tb-summary').innerHTML =
       data.tong_hop.data.filter(r=>r[0]).map(r=>{
@@ -415,7 +361,7 @@ function renderSummary(data){
         return `<tr>
           <td style="text-align:center;font-weight:600">${mn}</td>
           <td class="${tgClass}">${isNaN(tg)?r[1]:(tg>0?'+':'')+(tg*100).toFixed(2)+'%'}</td>
-          <td style="text-align:center">${r[2]?mdClass(r[2]):'—'}</td>
+          <td style="text-align:center">${r[2]||'—'}</td>
           ${[3,4,5,6,7,8,9,10,11,12,13].map(i=>`<td>${r[i]?parseFloat(r[i]).toLocaleString('vi-VN',{maximumFractionDigits:2}):'—'}</td>`).join('')}
         </tr>`;
       }).join('');
@@ -474,7 +420,7 @@ function renderMonth(month, mdata){
     </div>
     <div class="row1"><div class="card">
       <div class="card-title">Bảng phân tích VNINDEX — ${label}</div>
-      <div class="card-sub">Dữ liệu từng phiên giao dịch</div>
+      <div class="card-sub">Dữ liệu từng phiên giao dịch (W1 → AD25)</div>
       <div class="tbl-wrap"><table>
         <thead><tr><th>Ngày</th><th>Đóng cửa</th><th>Mở cửa</th><th>Cao nhất</th><th>Thấp nhất</th><th>KL Khớp (triệu)</th><th>GT Khớp (tỷ)</th><th>% Thay đổi</th></tr></thead>
         <tbody id="tb-${month}-vnindex"></tbody>
@@ -629,8 +575,8 @@ function fillVNIndex(month, rows, color){
       responsive:true,maintainAspectRatio:false,
       interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${ctx.parsed.y?.toLocaleString('vi-VN',{minimumFractionDigits:2})??'—'}`}}},
-      scales:{x:{ticks:{font:{size:10.5},color:'#8a83a3',maxRotation:45,autoSkip:true,maxTicksLimit:15},grid:{color:'#f1eef8'}},
-              y:{ticks:{font:{size:10.5},color:'#8a83a3',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f1eef8'}}}
+      scales:{x:{ticks:{font:{size:10.5},color:'#888',maxRotation:45,autoSkip:true,maxTicksLimit:15},grid:{color:'#f0efec'}},
+              y:{ticks:{font:{size:10.5},color:'#888',callback:v=>v.toLocaleString('vi-VN')},grid:{color:'#f0efec'}}}
     }});
   }
   mkBar('ch-'+month+'-vol',labs,{label:'KL (triệu)',data:rows.map(r=>+(r.vol_kl/1e6).toFixed(1))},color,200);
@@ -753,14 +699,14 @@ function fillTD(month, rows, color){
   if(c){
     c.parentElement.style.height='210px';
     CI['ch-'+month+'-td-mb']=new Chart(c,{type:'bar',data:{labels:labs,datasets:[
-      {label:'GT Mua (tỷ)',data:rows.map(r=>+(r.gt_mua||0).toFixed(1)),backgroundColor:'#10a37fbb',borderColor:'#10a37f',borderWidth:1,borderRadius:3},
-      {label:'GT Bán (tỷ)',data:rows.map(r=>-(r.gt_ban||0).toFixed(1)),backgroundColor:'#e5385cbb',borderColor:'#e5385c',borderWidth:1,borderRadius:3}
+      {label:'GT Mua (tỷ)',data:rows.map(r=>+(r.gt_mua||0).toFixed(1)),backgroundColor:'#16a34a88',borderColor:'#16a34a',borderWidth:1,borderRadius:3},
+      {label:'GT Bán (tỷ)',data:rows.map(r=>-(r.gt_ban||0).toFixed(1)),backgroundColor:'#dc262688',borderColor:'#dc2626',borderWidth:1,borderRadius:3}
     ]},options:{
       responsive:true,maintainAspectRatio:false,
       plugins:{legend:{display:false}},
       scales:{
-        x:{ticks:{font:{size:10.5},color:'#8a83a3',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{display:false}},
-        y:{ticks:{font:{size:10.5},color:'#8a83a3',callback:v=>Math.abs(v).toLocaleString('vi-VN')},grid:{color:'#f1eef8'},
+        x:{ticks:{font:{size:10.5},color:'#888',maxRotation:45,autoSkip:true,maxTicksLimit:14},grid:{display:false}},
+        y:{ticks:{font:{size:10.5},color:'#888',callback:v=>Math.abs(v).toLocaleString('vi-VN')},grid:{color:'#f0efec'},
            stacked:false}
       }
     }});
@@ -797,105 +743,6 @@ function switchSec(month, sec, el){
 }
 
 fetchData();
-// ─────────────────────────────────────────────────────────
-// 🎯 SENTIMENT + GIÁ TRỊ THỰC (sentiment.json - cập nhật mỗi ngày bởi sentiment_daily.py)
-// ─────────────────────────────────────────────────────────
-let SV=null, SVF='ALL';
-async function loadSentiment(){
-  try{
-    const r=await fetch('./sentiment.json?t='+Date.now());
-    if(!r.ok) return;
-    SV=await r.json();
-  }catch(e){ return; }
-  const nav=document.getElementById('nav-bar');
-  const tab=document.createElement('div');
-  tab.className='ntab'; tab.textContent='🎯 Sentiment & Giá trị thực';
-  tab.onclick=function(){goto('sentiment',this); svChart();};
-  nav.insertBefore(tab, nav.children[1]||null);
-  const pg=document.createElement('div'); pg.className='page'; pg.id='p-sentiment';
-  document.getElementById('month-pages').appendChild(pg);
-  SVC=null; renderSentiment();
-}
-const svP=v=>v==null?'—':(v>0?'+':'')+(v*100).toFixed(0)+'%';
-const svN=v=>v==null?'—':Math.round(v).toLocaleString('vi-VN');
-function svCls(a){a=a||'';if(a.startsWith('MUA'))return 'sv-buy';if(a.startsWith('BÁN')||a.startsWith('TRÁNH')||a.startsWith('GIẢM')||a.startsWith('XEM LẠI'))return 'sv-sell';if(a.startsWith('GIỮ'))return 'sv-hold';return 'sv-wait';}
-function svSpark(h){
-  h=(h||[]).filter(x=>x!=null); if(h.length<2) return '';
-  const mn=Math.min(...h,0), mx=Math.max(...h,0.0001), W=70, H=18;
-  const pts=h.map((v,i)=>`${(i*(W-2)/(h.length-1)+1).toFixed(1)},${(H-1-(v-mn)/(mx-mn)*(H-2)).toFixed(1)}`).join(' ');
-  const y0=(H-1-(0-mn)/(mx-mn)*(H-2)).toFixed(1);
-  return `<svg width="${W}" height="${H}"><line x1="0" x2="${W}" y1="${y0}" y2="${y0}" stroke="#ccc"/><polyline points="${pts}" fill="none" stroke="#2a78d6" stroke-width="1.4"/></svg>`;
-}
-function renderSentiment(){
-  const m=SV.market, v=SV.verdict||{}, col='#'+m.color;
-  const comps=m.components.map(c=>{
-    if(c.v==null) return `<tr><td class="l">${c.name}</td><td>${(c.w*100).toFixed(0)}%</td><td>—</td><td class="l" style="color:#999">không dùng</td></tr>`;
-    const w=Math.abs(c.v)*50, left=c.v>=0?50:50-w;
-    return `<tr><td class="l">${c.name}</td><td>${(c.w*100).toFixed(0)}%</td><td>${c.v>0?'+':''}${c.v.toFixed(2)}</td>
-      <td class="l"><span class="sv-bar"><i style="left:${left}%;width:${w}%;background:${c.v>=0?'#10a37f':'#e5385c'}"></i><s></s></span></td></tr>`;}).join('');
-  const notes=(v.notes||[]).map(n=>`<div class="sv-note">• ${n}</div>`).join('');
-  const acts=['ALL',...new Set(SV.stocks.map(s=>s.action_mkt))];
-  document.getElementById('p-sentiment').innerHTML=`
-  <div class="kpi-grid">
-    ${kpi('Sentiment phiên '+SV.as_of, `<span style="color:${col}">${m.score}/100</span>`,'')}
-    ${kpi('Đánh giá', `<span style="color:${col}">${m.zone}</span>`,'')}
-    ${kpi('5 phiên trước', m.score_5d??'—','')}
-    ${kpi('VNINDEX', f2(m.close),'')}
-    ${kpi('Giải ngân phần cổ phiếu', (m.alloc*100).toFixed(0)+'%','')}
-    ${kpi('Mã RẺ / KT khỏe', (v.n_cheap??'—')+' / '+(v.n_ready??'—'),'')}
-  </div>
-  <div class="sv-box" style="border-left-color:${col}">
-    <div style="font-size:11px;color:#7a8494;margin-bottom:4px">NHẬN ĐỊNH THÁNG ${v.month||''} — nên mua hay bán?</div>
-    <b>${v.verdict||''}</b>${notes}
-    <div style="margin-top:6px;font-size:12px">Theo dõi ưu tiên: <b>${v.watchlist||'—'}</b></div>
-  </div>
-  <div class="row2">
-    <div class="card"><div class="card-title">Điểm sentiment vs VNINDEX</div>
-      <div class="card-sub">0-30 Xấu · 30-45 Yếu · 45-55 Trung tính · 55-70 Tốt · >70 Rất tốt</div>
-      <div class="ch-wrap" style="height:240px"><canvas id="ch-sv"></canvas></div></div>
-    <div class="card"><div class="card-title">Thành phần điểm hôm nay</div>
-      <div class="card-sub">${SV.flow_status||''}</div>
-      <table class="sv-tbl" style="margin-top:6px"><tr><th>Thành phần</th><th>Trọng số</th><th>Điểm</th><th>-1 ← 0 → +1</th></tr>${comps}</table></div>
-  </div>
-  <div class="card" style="margin-top:14px">
-    <div class="card-title">Giá trị thực (cố định theo kỳ định giá) so với giá hôm nay</div>
-    <div class="card-sub">Giá MUA = GTT/1,2 (biên an toàn 20%) · Giá BÁN = GTT/0,9 · Tin 60 ngày: bấm để xem tiêu đề (⚠ VETO = tin cực xấu, không mua) · Upside đổi mỗi ngày theo giá, GTT chỉ đổi khi có kỳ định giá mới · ô vàng = upside &gt;100% (kiểm tra mô hình)</div>
-    <div class="sv-flt">${acts.map(a=>`<button class="stab${a===SVF?' active':''}" onclick="SVF='${a}';renderSvTable()">${a==='ALL'?'Tất cả':a}</button>`).join('')}</div>
-    <div style="overflow:auto;max-height:640px"><table class="sv-tbl" id="sv-tbl"></table></div>
-  </div>
-  <div style="margin:14px 2px;color:#7030a0;font-style:italic;font-size:11.5px">[⚠ Nhận định định lượng tự động, không phải tư vấn đầu tư. Kiểm tra tin tức, BCTC và sự kiện chia tách/thưởng cổ phiếu trước khi giao dịch. Cập nhật: ${SV.updated_at}]</div>`;
-  renderSvTable();
-}
-let SVC=null;
-function svChart(){            // vẽ khi tab đang hiện (canvas ẩn sẽ có kích thước 0)
-  if(SVC) return;
-  const h=SV.history;
-  SVC=new Chart(document.getElementById('ch-sv'),{type:'line',data:{labels:h.map(x=>x.d),datasets:[
-    {label:'Sentiment',data:h.map(x=>x.s),borderColor:'#7b2ff7',backgroundColor:'rgba(123,47,247,.10)',fill:true,tension:.3,borderWidth:2.4,pointRadius:0,yAxisID:'y'},
-    {label:'VNINDEX',data:h.map(x=>x.c),borderColor:'#d21f9b',borderDash:[4,3],borderWidth:1.4,pointRadius:0,yAxisID:'y1'}]},
-    options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
-      scales:{y:{min:0,max:100,position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}},x:{ticks:{maxTicksLimit:8}}}}});
-}
-function svNews(n){
-  if(!n) return '<span style="color:#b5afc7">—</span>';
-  const c=n.severe?'sv-sell':(n.score>=0.5?'sv-buy':(n.score<=-0.5?'sv-sell':'sv-wait'));
-  const it=(n.items||[]).map(x=>`<div class="nw-it"><span class="nw-s ${x.s>0?'up':(x.s<0?'down':'flat')}">${x.s>0?'+':''}${x.s}</span> <span class="nw-d">${x.d.slice(8,10)}/${x.d.slice(5,7)}</span> ${x.u?`<a href="${x.u}" target="_blank" rel="noopener">${x.t}</a>`:x.t}</div>`).join('');
-  return `<details class="nw"><summary><span class="sv-act ${c}">${n.severe?'⚠ VETO':(n.score>0?'+':'')+n.score.toFixed(1)}</span> <span class="nw-c">${n.pos}↑ ${n.neg}↓ / ${n.n} tin</span></summary>${n.severe?`<div class="nw-sev">${n.severe}</div>`:''}${it||'<div class="nw-it">Không có tin nổi bật</div>'}</details>`;
-}
-function renderSvTable(){
-  document.querySelectorAll('.sv-flt .stab').forEach(b=>b.classList.toggle('active',(b.textContent==='Tất cả'?'ALL':b.textContent)===SVF));
-  const rows=SV.stocks.filter(s=>SVF==='ALL'||s.action_mkt===SVF);
-  document.getElementById('sv-tbl').innerHTML=`<tr><th>Mã</th><th>Ngành</th><th>Khuyến nghị</th><th>Tin 60 ngày</th><th>Điểm</th><th>Định giá</th><th>Giá hôm nay</th>
-    <th>GTT (kỳ)</th><th>Upside nay</th><th>Upside lúc ĐG</th><th>Upside 60 phiên</th><th>Giá MUA</th><th>Cách giá mua</th><th>Giá BÁN</th><th>Xu hướng</th><th>RSI</th><th>RS60</th><th>Lý do</th></tr>`+
-  rows.map(s=>`<tr><td class="l"><b>${s.ticker}</b></td><td class="l">${s.industry||''}</td>
-    <td class="l"><span class="sv-act ${svCls(s.action_mkt)}">${s.action_mkt}</span></td><td class="l">${svNews(s.news)}</td><td>${s.total??''}</td><td>${s.val_class}</td>
-    <td>${svN(s.price)}</td><td>${s.iv?svN(s.iv):(s.psg_now!=null?'PSG '+s.psg_now.toFixed(2):'—')}<div style="font-size:10px;color:#999">${s.iv_quarter||''}</div></td>
-    <td class="${s.suspicious?'sv-warn':''}">${svP(s.upside)}</td><td>${svP(s.upside_at_load)}</td><td>${svSpark(s.upside_hist)}</td>
-    <td>${svN(s.buy_price)}</td><td style="color:${(s.to_buy_price??1)<=0?'#1a8a4a':'#666'}">${svP(s.to_buy_price)}</td><td>${svN(s.sell_price)}</td>
-    <td class="l">${s.trend||''}</td><td>${s.rsi14!=null?Math.round(s.rsi14):'—'}</td><td>${svP(s.rs60)}</td>
-    <td class="l" style="white-space:normal;min-width:240px;font-size:11px;color:#555">${s.reason||''}</td></tr>`).join('');
-}
-
 </script>
 </body>
 </html>
