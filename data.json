@@ -1,7 +1,7 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "07/12/2026 19:24:21",
+  "updated_at": "07/12/2026 21:53:41",
   "last_session": "07/12/2026",
   "months": {
     "January": {
@@ -10755,6 +10755,19 @@
           "xu_huong": "↑ Lệnh mua nhiều hơn",
           "pct_du": 0.1816,
           "pct_kltb": -0.2374
+        },
+        {
+          "date": "07/12/2026",
+          "sl_mua": 286402.0,
+          "kl_mua": 952854399.0,
+          "kltb_mua": 3327.0,
+          "sl_ban": 239389.0,
+          "kl_ban": 1100302157.0,
+          "kltb_ban": 4596.0,
+          "kl_rong": -147447758.0,
+          "xu_huong": "↑ Lệnh mua nhiều hơn",
+          "pct_du": 0.1642,
+          "pct_kltb": -0.3814
         }
       ],
       "tu_doanh": [
