@@ -140,8 +140,10 @@ td.mu{background:var(--down-bg)}td.mua{background:var(--up-bg)}
 .nw-sev{background:#fff3a6;color:#d0021b;font-weight:700;font-size:11.5px;padding:4px 6px;border-radius:6px;margin-top:5px;white-space:normal}
 
 /* RADAR CHART POPUP */
+.sv-tbl tbody tr:hover{background:#f1e9ff;transition:background .15s}
 .radar-overlay{position:fixed;inset:0;z-index:100;background:rgba(28,18,51,.55);display:flex;align-items:center;justify-content:center;animation:fade .2s ease}
 .radar-card{background:#fff;border-radius:20px;padding:28px 24px 18px;width:420px;max-width:94vw;box-shadow:0 24px 64px -16px rgba(74,20,150,.35);position:relative}
+@media(max-width:680px){.radar-card{width:98vw!important}}
 .radar-card .rc-close{position:absolute;top:12px;right:16px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--muted)}
 .radar-card .rc-title{font-size:16px;font-weight:800;color:var(--ink);margin-bottom:2px}
 .radar-card .rc-sub{font-size:12px;color:var(--muted);margin-bottom:12px}
@@ -1006,12 +1008,12 @@ function renderSentiment(){
         <option value="">Sắp xếp mặc định</option>
         <option value="total">Điểm tổng (cao→thấp)</option>
         <option value="upside">Upside (cao→thấp)</option>
-        <option value="to_buy_price">Cách giá mua</option>
         <option value="price">Giá hiện tại</option>
         <option value="risk_score">Rủi ro (cao→thấp)</option>
         <option value="season_bonus">Bonus mùa (cao→thấp)</option>
         <option value="T">Kỹ thuật T (cao→thấp)</option>
       </select>
+      <button class="btn" style="font-size:12px;padding:7px 14px;background:var(--grad2);color:#fff" onclick="showAddTicker()">➕ Thêm mã</button>
     </div>
     <div class="sv-flt">${acts.map(a=>`<button class="stab${a===SVF?' active':''}" onclick="SVF='${a}';renderSvTable()">${a==='ALL'?'Tất cả':a}</button>`).join('')}</div>
     <div style="overflow:auto;max-height:640px"><table class="sv-tbl" id="sv-tbl"></table></div>
@@ -1051,25 +1053,28 @@ function renderSvTable(){
     });
   }
   document.getElementById('sv-tbl').innerHTML=
-  `<tr><th class="sortable" data-col="ticker" onclick="svSort('ticker')">Mã</th><th>Ngành</th><th>Sector</th><th class="sortable" data-col="action_mkt" onclick="svSort('action_mkt')">Khuyến nghị</th><th>Tin 60 ngày</th><th class="sortable" data-col="total" onclick="svSort('total')">Điểm</th><th class="sortable" data-col="val_class" onclick="svSort('val_class')">Định giá</th><th class="sortable" data-col="price" onclick="svSort('price')">Giá hôm nay</th>
-    <th>GTT (kỳ)</th><th class="sortable" data-col="upside" onclick="svSort('upside')">Upside nay</th><th>Upside lúc ĐG</th><th>Upside 60 phiên</th><th>Giá MUA</th><th class="sortable" data-col="to_buy_price" onclick="svSort('to_buy_price')">Cách giá mua</th><th>Giá BÁN</th>
-    <th class="sortable" data-col="T" onclick="svSort('T')">T</th><th>T<sub>d</sub></th><th>W</th>
-    <th class="sortable" data-col="risk_score" onclick="svSort('risk_score')">Rủi ro</th><th class="sortable" data-col="season_bonus" onclick="svSort('season_bonus')">Mùa</th>
-    <th>Xu hướng</th><th class="sortable" data-col="rsi14" onclick="svSort('rsi14')">RSI</th><th>RS60</th><th>📊</th><th>Lý do</th></tr>`+
+  `<tr><th class="sortable" data-col="ticker" onclick="svSort('ticker')">Mã</th><th>Ngành</th>
+    <th class="sortable" data-col="action_mkt" onclick="svSort('action_mkt')">Khuyến nghị</th>
+    <th class="sortable" data-col="total" onclick="svSort('total')">Điểm</th>
+    <th class="sortable" data-col="val_class" onclick="svSort('val_class')">Định giá</th>
+    <th class="sortable" data-col="price" onclick="svSort('price')">Giá</th>
+    <th class="sortable" data-col="upside" onclick="svSort('upside')">Upside</th>
+    <th class="sortable" data-col="T" onclick="svSort('T')">T</th>
+    <th class="sortable" data-col="risk_score" onclick="svSort('risk_score')">Rủi ro</th>
+    <th class="sortable" data-col="season_bonus" onclick="svSort('season_bonus')">Mùa</th>
+    <th>Tin tức</th><th></th></tr>`+
   rows.map(s=>{
     const rCls=s.risk_score>=70?'risk-high':s.risk_score>=40?'risk-med':'risk-low';
     const sbCls=s.season_bonus>0?'sbonus-pos':s.season_bonus<0?'sbonus-neg':'sbonus-zero';
     const sb=s.season_bonus!=null?(s.season_bonus>0?'+':'')+Math.round(s.season_bonus*100)+'%':'—';
-    return `<tr><td class="l"><b>${s.ticker}</b></td><td class="l">${s.industry||''}</td><td class="l" style="font-size:11px">${s.sector||''}</td>
-    <td class="l"><span class="sv-act ${svCls(s.action_mkt)}">${s.action_mkt}</span></td><td class="l">${svNews(s.news)}</td><td>${s.total??''}</td><td>${s.val_class}</td>
-    <td>${svN(s.price)}</td><td>${s.iv?svN(s.iv):(s.psg_now!=null?'PSG '+s.psg_now.toFixed(2):'—')}<div style="font-size:10px;color:#999">${s.iv_quarter||''}</div></td>
-    <td class="${s.suspicious?'sv-warn':''}">${svP(s.upside)}</td><td>${svP(s.upside_at_load)}</td><td>${svSpark(s.upside_hist)}</td>
-    <td>${svN(s.buy_price)}</td><td style="color:${(s.to_buy_price??1)<=0?'#1a8a4a':'#666'}">${svP(s.to_buy_price)}</td><td>${svN(s.sell_price)}</td>
-    <td style="font-weight:700">${s.T!=null?s.T.toFixed(2):'—'}</td><td style="font-size:11px;color:#888">${s.T_daily!=null?s.T_daily.toFixed(2):'—'}</td><td style="font-size:11px;color:#888">${s.weekly_confirm!=null?s.weekly_confirm.toFixed(2):'—'}</td>
+    return `<tr onclick="showRadar('${s.ticker}')" style="cursor:pointer"><td class="l"><b>${s.ticker}</b></td><td class="l" style="font-size:11px">${s.industry||''}</td>
+    <td class="l"><span class="sv-act ${svCls(s.action_mkt)}">${s.action_mkt}</span></td>
+    <td><b>${s.total??''}</b></td><td>${s.val_class} ${svP(s.upside)}</td>
+    <td>${svN(s.price)}</td><td class="${s.suspicious?'sv-warn':''}" style="color:${(s.upside||0)>0?'var(--up)':'var(--down)'}">${svP(s.upside)}</td>
+    <td style="font-weight:700">${s.T!=null?s.T.toFixed(2):'—'}</td>
     <td class="${rCls}">${s.risk_score!=null?Math.round(s.risk_score):'—'}</td><td class="${sbCls}">${sb}</td>
-    <td class="l">${s.trend||''}</td><td>${s.rsi14!=null?Math.round(s.rsi14):'—'}</td><td>${svP(s.rs60)}</td>
-    <td style="text-align:center"><button class="stab" style="padding:4px 8px;font-size:10px" onclick="showRadar('${s.ticker}')">📊</button></td>
-    <td class="l" style="white-space:normal;min-width:240px;font-size:11px;color:#555">${s.reason||''}</td></tr>`;
+    <td class="l">${svNews(s.news)}</td>
+    <td style="text-align:center"><button class="stab" style="padding:4px 8px;font-size:10px" onclick="event.stopPropagation();showRadar('${s.ticker}')">Chi tiết</button></td></tr>`;
   }).join('');
   // Update sort indicators
   document.querySelectorAll('#sv-tbl th.sortable').forEach(th=>{
@@ -1085,6 +1090,61 @@ function svSort(col){
 function svSearchInput(v){SV_Q=v; renderSvTable();}
 
 // ─────────────────────────────────────────────────────────
+// ➕ THÊM MÃ CỔ PHIẾU MỚI
+function showAddTicker(){
+  const existing = SV.stocks.map(s=>s.ticker).join(', ');
+  const overlay=document.createElement('div');
+  overlay.className='radar-overlay';
+  overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};
+  overlay.innerHTML=`<div class="radar-card" style="width:420px">
+    <button class="rc-close" onclick="this.closest('.radar-overlay').click()">&times;</button>
+    <div class="rc-title" style="margin-bottom:4px">➕ Thêm mã cổ phiếu mới</div>
+    <div class="rc-sub" style="margin-bottom:12px">Nhập mã để thêm vào danh sách theo dõi. Pipeline sẽ tự động lấy dữ liệu khi chạy lần sau.</div>
+    <div style="margin-bottom:14px">
+      <input type="text" id="new-ticker-input" placeholder="VD: HPG, VHM, MWG..."
+        style="width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;font-family:var(--font);text-transform:uppercase;outline:none"
+        onkeyup="this.value=this.value.toUpperCase()">
+    </div>
+    <div id="add-ticker-status" style="font-size:12px;margin-bottom:10px"></div>
+    <div style="display:flex;gap:8px">
+      <button class="btn" style="flex:1;background:var(--grad2);color:#fff" onclick="addNewTicker()">Thêm & Lưu</button>
+      <button class="btn" style="flex:1;background:#f0edf5;color:var(--ink)" onclick="this.closest('.radar-overlay').remove()">Đóng</button>
+    </div>
+    <div style="margin-top:12px;font-size:11px;color:var(--muted)">
+      <b>Đang theo dõi (${SV.stocks.length} mã):</b> ${existing}
+    </div>
+  </div>`;
+  document.body.appendChild(overlay);
+  setTimeout(()=>document.getElementById('new-ticker-input').focus(),100);
+}
+function addNewTicker(){
+  const inp=document.getElementById('new-ticker-input');
+  const status=document.getElementById('add-ticker-status');
+  const raw=inp.value.trim().toUpperCase();
+  if(!raw){status.innerHTML='<span style="color:var(--down)">⚠️ Vui lòng nhập mã cổ phiếu</span>';return;}
+  // Parse multiple tickers separated by comma, space or semicolon
+  const tickers=raw.split(/[,;\s]+/).filter(t=>t.length>=2 && t.length<=6 && /^[A-Z0-9]+$/.test(t));
+  if(tickers.length===0){status.innerHTML='<span style="color:var(--down)">⚠️ Mã không hợp lệ. VD: HPG, VHM</span>';return;}
+  const existing=SV.stocks.map(s=>s.ticker);
+  const dupes=tickers.filter(t=>existing.includes(t));
+  const newOnes=tickers.filter(t=>!existing.includes(t));
+  if(newOnes.length===0){status.innerHTML='<span style="color:var(--amber)">ℹ️ Tất cả mã đã có trong danh sách</span>';return;}
+  // Save to localStorage as pending watchlist additions
+  let pending=[];
+  try{pending=JSON.parse(localStorage.getItem('stock_pending_tickers')||'[]')}catch(e){}
+  newOnes.forEach(t=>{if(!pending.includes(t))pending.push(t)});
+  localStorage.setItem('stock_pending_tickers',JSON.stringify(pending));
+  // Also create a downloadable JSON file for the pipeline
+  const blob=new Blob([JSON.stringify({add_tickers:pending,saved_at:new Date().toISOString()},null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='add_tickers.json';
+  document.body.appendChild(a);a.click();a.remove();
+  status.innerHTML=`<span style="color:var(--up)">✅ Đã thêm: <b>${newOnes.join(', ')}</b></span>
+    <div style="margin-top:4px;color:var(--ink2)">File <b>add_tickers.json</b> đã tải về máy.<br>Đặt vào thư mục <code>00.Stock</code> → chạy pipeline → mã mới sẽ xuất hiện.</div>
+    ${dupes.length?'<div style="margin-top:4px;color:var(--amber)">⚠️ Đã bỏ qua (trùng): '+dupes.join(', ')+'</div>':''}`;
+  inp.value='';
+}
+
+// ─────────────────────────────────────────────────────────
 // 📊 RADAR CHART PER STOCK
 // ─────────────────────────────────────────────────────────
 let radarCI=null;
@@ -1093,28 +1153,155 @@ function showRadar(ticker){
   if(!s) return;
   // Normalize values to 0-1 for radar
   const valS = s.val_class==='RẺ'?1:(s.val_class==='ĐẮT'?0:0.5);
-  const techT = s.T!=null?((s.T+1)/2):0.5;      // T is [-1,1] → [0,1]
+  const techT = s.T!=null?((s.T+1)/2):0.5;
   const mktS = SV.market?(SV.market.score/100):0.5;
   const newsN = s.news?(s.news.severe?0:((s.news.score+3)/6)):0.5;
-  const riskInv = s.risk_score!=null?(1-s.risk_score/100):0.5; // invert: low risk = high
-  const seasonB = s.season_bonus!=null?((s.season_bonus+0.1)/0.2):0.5; // [-0.1,+0.1]→[0,1]
+  const riskInv = s.risk_score!=null?(1-s.risk_score/100):0.5;
+  const seasonB = s.season_bonus!=null?((s.season_bonus+0.1)/0.2):0.5;
+
+  // --- VERDICT dễ hiểu cho người mới ---
+  const score = s.total??50;
+  let verdict='', verdictColor='', verdictIcon='';
+  if(s.action_mkt==='MUA' || s.action_mkt==='TÍCH LŨY'){
+    verdict='NÊN MUA'; verdictColor='#16a34a'; verdictIcon='✅';
+  } else if(s.action_mkt==='BÁN' || s.action_mkt==='CHỐT LỜI'){
+    verdict='NÊN BÁN'; verdictColor='#dc2626'; verdictIcon='🔴';
+  } else if(s.action_mkt==='THEO DÕI'){
+    verdict='THEO DÕI — CHƯA MUA'; verdictColor='#f59e0b'; verdictIcon='👀';
+  } else if(s.action_mkt==='THEO DÕI CHỜ THỊ TRƯỜNG'){
+    verdict='CHỜ THỊ TRƯỜNG TỐT HƠN'; verdictColor='#6b7280'; verdictIcon='⏳';
+  } else if(s.action_mkt==='KHÔNG ĐÁNH GIÁ'){
+    verdict='KHÔNG ĐỦ DỮ LIỆU'; verdictColor='#9ca3af'; verdictIcon='❓';
+  } else {
+    verdict=s.action_mkt||'—'; verdictColor='#6b7280'; verdictIcon='📊';
+  }
+
+  // --- Price analysis ---
+  const hasIV = s.iv!=null && s.iv>0;
+  const priceTxt = s.price!=null ? (s.price*1000).toLocaleString('vi-VN')+'đ' : '—';
+  const ivTxt = hasIV ? (s.iv*1000).toLocaleString('vi-VN')+'đ' : (s.psg_now!=null?'PSG: '+s.psg_now.toFixed(2):'Chưa có');
+  const buyTxt = s.buy_price!=null ? (s.buy_price*1000).toLocaleString('vi-VN')+'đ' : '—';
+  const sellTxt = s.sell_price!=null ? (s.sell_price*1000).toLocaleString('vi-VN')+'đ' : '—';
+
+  // --- Season analysis ---
+  const season = getMacroSeason();
+  const sbVal = s.season_bonus!=null ? s.season_bonus : 0;
+  let seasonVerdict = sbVal > 0 ? '✅ Ngành này HƯỞNG LỢI trong mùa '+season.name
+    : sbVal < 0 ? '⚠️ Ngành này BẤT LỢI trong mùa '+season.name
+    : '➖ Ngành này TRUNG TÍNH trong mùa hiện tại';
+
+  // --- Risk text ---
+  const riskVal = s.risk_score!=null ? Math.round(s.risk_score) : 50;
+  let riskTxt = riskVal < 30 ? 'THẤP — Cổ phiếu ổn định' : riskVal < 50 ? 'TRUNG BÌNH — Biến động vừa phải' : riskVal < 70 ? 'KHÁ CAO — Cần theo dõi sát' : 'CAO — Rủi ro lớn, chỉ cho trader kinh nghiệm';
+  const riskCls = riskVal>=70?'risk-high':riskVal>=40?'risk-med':'risk-low';
+
+  // --- Technical text ---
+  const tVal = s.T!=null ? s.T : 0;
+  let techTxt = tVal > 0.5 ? '📈 XU HƯỚNG TĂNG — Giá trên MA20/50, momentum mạnh' : tVal > 0 ? '📈 Nhẹ tích cực — Giá gần MA trung bình' : tVal > -0.5 ? '📉 Nhẹ tiêu cực — Giá dưới MA, đà yếu' : '📉 XU HƯỚNG GIẢM — Giá dưới tất cả MA, momentum yếu';
+
+  // --- Why reasons ---
+  let whyList = [];
+  if(hasIV && s.upside>20) whyList.push('💰 Giá hiện tại THẤP hơn giá trị thực '+svP(s.upside));
+  if(hasIV && s.upside<-10) whyList.push('⚠️ Giá hiện tại CAO hơn giá trị thực');
+  if(s.psg_now!=null && s.psg_now<1) whyList.push('💰 PSG < 1 — Giá/Doanh thu hấp dẫn');
+  if(tVal>0.3) whyList.push('📈 Kỹ thuật tích cực — Giá trending lên');
+  if(tVal<-0.3) whyList.push('📉 Kỹ thuật tiêu cực — Giá trending xuống');
+  if(mktS>0.6) whyList.push('🌍 Thị trường chung đang TỐT');
+  if(mktS<0.4) whyList.push('🌍 Thị trường chung đang XẤU — cẩn thận');
+  if(s.news && s.news.severe) whyList.push('🚨 CÓ TIN XẤU NGHIÊM TRỌNG — VETO mua');
+  if(sbVal>0) whyList.push('🌿 Ngành hưởng lợi từ chu kỳ kinh tế');
+  if(sbVal<0) whyList.push('❄️ Ngành bất lợi trong chu kỳ hiện tại');
+  if(riskVal>70) whyList.push('⚡ Rủi ro cao — Beta lớn hoặc thanh khoản thấp');
+  if(s.rsi14!=null && s.rsi14>75) whyList.push('⚠️ RSI > 75 — Có thể bị QUÁ MUA');
+  if(s.rsi14!=null && s.rsi14<25) whyList.push('💡 RSI < 25 — Có thể bị QUÁ BÁN');
+  if(whyList.length===0) whyList.push('ℹ️ Chưa đủ tín hiệu rõ ràng');
+
+  // --- News summary ---
+  let newsSec = '';
+  if(s.news){
+    const nw = s.news;
+    const newsItems = (nw.top||[]).map(n=>`<div style="font-size:11.5px;padding:4px 0;border-bottom:1px solid #f0edf5">
+      <span class="${n.sentiment==='negative'?'nw-neg':'nw-pos'}">${n.sentiment==='negative'?'−':'+'}</span>
+      ${n.title} <span style="color:#aaa;font-size:10px">${n.source||''}</span></div>`).join('');
+    newsSec = `<div style="margin-top:8px">
+      <div style="font-weight:700;margin-bottom:4px">📰 Tin tức 60 ngày (${nw.n_pos||0} tích cực · ${nw.n_neg||0} tiêu cực${nw.severe?' · 🚨 VETO':''})</div>
+      ${newsItems||'<div style="color:#999;font-size:12px">Không có tin đáng chú ý</div>'}
+    </div>`;
+  }
 
   const overlay=document.createElement('div');
   overlay.className='radar-overlay';
   overlay.onclick=e=>{if(e.target===overlay){if(radarCI){radarCI.destroy();radarCI=null}overlay.remove()}};
-  overlay.innerHTML=`<div class="radar-card">
+  overlay.innerHTML=`<div class="radar-card" style="width:620px;max-height:92vh;overflow-y:auto">
     <button class="rc-close" onclick="this.closest('.radar-overlay').click()">&times;</button>
-    <div class="rc-title">${s.ticker} — Phân tích đa chiều</div>
-    <div class="rc-sub">${s.industry||''} · ${s.sector||''} · Điểm tổng: ${s.total??'—'}/100 · ${s.action_mkt||''}</div>
-    <canvas id="ch-radar" height="260"></canvas>
-    <div class="rc-meta">
-      <span>Định giá <b>${s.val_class} ${s.upside!=null?svP(s.upside):''}</b></span>
-      <span>Kỹ thuật T <b>${s.T!=null?s.T.toFixed(2):'—'} (D:${s.T_daily!=null?s.T_daily.toFixed(2):'—'} W:${s.weekly_confirm!=null?s.weekly_confirm.toFixed(2):'—'})</b></span>
-      <span>Rủi ro <b class="${s.risk_score>=70?'risk-high':s.risk_score>=40?'risk-med':'risk-low'}">${s.risk_score!=null?Math.round(s.risk_score):'—'}/100</b></span>
-      <span>Beta <b>${s.beta!=null?s.beta.toFixed(2):'—'}</b></span>
-      <span>Biến động 60d <b>${s.volatility_60d!=null?(s.volatility_60d*100).toFixed(1)+'%':'—'}</b></span>
-      <span>Mùa bonus <b class="${s.season_bonus>0?'sbonus-pos':s.season_bonus<0?'sbonus-neg':'sbonus-zero'}">${s.season_bonus!=null?(s.season_bonus>0?'+':'')+(s.season_bonus*100).toFixed(0)+'%':'—'}</b></span>
+
+    <!-- HEADER: Verdict lớn -->
+    <div style="text-align:center;padding:8px 0 12px">
+      <div style="font-size:28px;margin-bottom:4px">${verdictIcon}</div>
+      <div style="font-size:22px;font-weight:800;color:${verdictColor}">${verdict}</div>
+      <div class="rc-title" style="margin-top:4px">${s.ticker} — ${s.industry||''}</div>
+      <div class="rc-sub">${s.sector||''} · Điểm tổng: <b>${score}/100</b></div>
     </div>
+
+    <!-- SCORE BAR -->
+    <div style="background:#f0edf5;border-radius:10px;height:14px;margin:0 20px 16px;overflow:hidden">
+      <div style="height:100%;width:${score}%;border-radius:10px;background:${score>=65?'linear-gradient(90deg,#16a34a,#22c55e)':score>=45?'linear-gradient(90deg,#f59e0b,#fbbf24)':'linear-gradient(90deg,#dc2626,#f87171)'}"></div>
+    </div>
+
+    <!-- 2 COLUMNS: Radar + Key Info -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px">
+      <div>
+        <canvas id="ch-radar" height="220"></canvas>
+      </div>
+      <div>
+        <div style="font-weight:700;font-size:13px;margin-bottom:8px;color:var(--v2)">💲 Giá & Định giá</div>
+        <div class="rc-meta" style="grid-template-columns:1fr;gap:4px">
+          <span>Giá hiện tại <b>${priceTxt}</b></span>
+          <span>Giá trị thực <b>${ivTxt}</b></span>
+          ${hasIV?`<span>Upside <b style="color:${(s.upside||0)>0?'#16a34a':'#dc2626'}">${svP(s.upside)}</b></span>`:''}
+          <span>Giá nên mua <b style="color:#16a34a">${buyTxt}</b></span>
+          <span>Giá nên bán <b style="color:#dc2626">${sellTxt}</b></span>
+        </div>
+        <div style="font-weight:700;font-size:13px;margin:12px 0 6px;color:var(--v2)">⚡ Rủi ro</div>
+        <div class="rc-meta" style="grid-template-columns:1fr;gap:4px">
+          <span>Mức rủi ro <b class="${riskCls}">${riskVal}/100 — ${riskVal<40?'Thấp':riskVal<70?'TB':'Cao'}</b></span>
+          <span>Beta <b>${s.beta!=null?s.beta.toFixed(2):'—'}</b></span>
+          <span>Biến động <b>${s.volatility_60d!=null?s.volatility_60d.toFixed(1)+'%':'—'}</b></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY: Lý do phân tích -->
+    <div class="card" style="margin:0 0 12px;box-shadow:none;border:1px solid var(--line);padding:14px 16px">
+      <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--v1)">🔍 Vì sao ${verdict}?</div>
+      ${whyList.map(w=>'<div style="padding:3px 0;font-size:12.5px">'+w+'</div>').join('')}
+    </div>
+
+    <!-- TECHNICAL -->
+    <div class="card" style="margin:0 0 12px;box-shadow:none;border:1px solid var(--line);padding:14px 16px">
+      <div style="font-weight:800;font-size:14px;margin-bottom:6px;color:var(--v1)">📊 Phân tích kỹ thuật</div>
+      <div style="font-size:12.5px;margin-bottom:8px">${techTxt}</div>
+      <div class="rc-meta" style="gap:4px">
+        <span>T tổng <b>${s.T!=null?s.T.toFixed(2):'—'}</b></span>
+        <span>T ngày <b>${s.T_daily!=null?s.T_daily.toFixed(2):'—'}</b></span>
+        <span>T tuần <b>${s.weekly_confirm!=null?s.weekly_confirm.toFixed(2):'—'}</b></span>
+        <span>RSI(14) <b style="color:${(s.rsi14||50)>70?'#dc2626':(s.rsi14||50)<30?'#16a34a':'inherit'}">${s.rsi14!=null?Math.round(s.rsi14):'—'}</b></span>
+        <span>RS60 <b>${svP(s.rs60)}</b></span>
+        <span>Xu hướng <b>${s.trend||'—'}</b></span>
+      </div>
+    </div>
+
+    <!-- SEASON FIT -->
+    <div class="card" style="margin:0 0 12px;box-shadow:none;border:1px solid var(--line);padding:14px 16px">
+      <div style="font-weight:800;font-size:14px;margin-bottom:6px;color:var(--v1)">🌍 Phù hợp chu kỳ kinh tế?</div>
+      <div style="font-size:13px;font-weight:600">${seasonVerdict}</div>
+      <div style="font-size:11.5px;color:#666;margin-top:4px">Mùa bonus: <b class="${sbVal>0?'sbonus-pos':sbVal<0?'sbonus-neg':'sbonus-zero'}">${sbVal>0?'+':''}${(sbVal*100).toFixed(0)}%</b> · Mùa hiện tại: ${season.name}</div>
+    </div>
+
+    <!-- NEWS -->
+    ${newsSec?`<div class="card" style="margin:0 0 8px;box-shadow:none;border:1px solid var(--line);padding:14px 16px">${newsSec}</div>`:''}
+
+    <div style="text-align:center;color:var(--muted);font-size:10.5px;margin-top:4px">Dữ liệu: ${s.price_date||'—'} · ${s.reason||''}</div>
   </div>`;
   document.body.appendChild(overlay);
   setTimeout(()=>{
