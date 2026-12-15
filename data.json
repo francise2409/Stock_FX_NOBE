@@ -1,8 +1,8 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "14/12/2026 19:34:17",
-  "last_session": "14/12/2026",
+  "updated_at": "15/12/2026 20:46:37",
+  "last_session": "15/12/2026",
   "months": {
     "January": {
       "stats": {
@@ -8616,7 +8616,7 @@
           "close": 1753.2,
           "open": 1738.92,
           "high": 1756.3,
-          "low": 1138.78,
+          "low": 1738.78,
           "vol_kl": 493148100.0,
           "val_ty": 10171.48
         },
@@ -8625,7 +8625,7 @@
           "close": 1759.08,
           "open": 1755.34,
           "high": 1763.84,
-          "low": 1737.94,
+          "low": 1734.94,
           "vol_kl": 715074400.0,
           "val_ty": 14533.39
         },
@@ -8871,7 +8871,7 @@
           "gt_mua": 1820.71,
           "kl_ban": 80473261.0,
           "gt_ban": 2267.13,
-          "pct_chg": -0.008,
+          "pct_chg": -0.0082,
           "trang_thai": "Bán ròng",
           "cuong_do": -0.1092,
           "xu_huong": "↑ Áp lực bán giảm",
@@ -10568,15 +10568,15 @@
     },
     "December": {
       "stats": {
-        "tong_lenh_khop": 4275.137,
-        "avg_lenh_20ng": 427.5137,
-        "tong_gtgd": 89.6529,
-        "avg_gtgd_20ng": 8.9653,
+        "tong_lenh_khop": 4563.9016,
+        "avg_lenh_20ng": 414.9001,
+        "tong_gtgd": 97.1308,
+        "avg_gtgd_20ng": 8.8301,
         "vnindex_dau_thang": 1652.64,
-        "vnindex_cuoi_thang": 1662.02,
-        "tang_truong": 0.0057,
+        "vnindex_cuoi_thang": 1659.18,
+        "tang_truong": 0.004,
         "muc_do": "Sideway or Weak",
-        "so_phien": 10
+        "so_phien": 11
       },
       "vnindex": [
         {
@@ -10666,8 +10666,17 @@
           "open": 1664.7,
           "high": 1679.17,
           "low": 1661.57,
-          "vol_kl": 430346900.0,
-          "val_ty": 7844.14
+          "vol_kl": 358677100.0,
+          "val_ty": 7784.15
+        },
+        {
+          "date": "15/12/2026",
+          "close": 1659.18,
+          "open": 1661.25,
+          "high": 1665.98,
+          "low": 1652.12,
+          "vol_kl": 360434400.0,
+          "val_ty": 7537.92
         }
       ],
       "khoi_ngoai": [
@@ -10810,13 +10819,27 @@
           "cuong_do": -0.1202,
           "xu_huong": "↑ Áp lực bán giảm",
           "delta_gt": 0.1659
+        },
+        {
+          "date": "15/12/2026",
+          "kl_rong": -1481705.0,
+          "gt_rong": 121.46,
+          "kl_mua": 60598344.0,
+          "gt_mua": 1670.35,
+          "kl_ban": 62080049.0,
+          "gt_ban": 1548.89,
+          "pct_chg": -0.0017,
+          "trang_thai": "Mua ròng",
+          "cuong_do": 0.0377,
+          "xu_huong": "↑ Mua ròng tăng",
+          "delta_gt": 0.1415
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -178.3949,
-        "tb_kl_rong": -17.8395,
-        "tong_gt_rong": -5293.91,
-        "tb_gt_rong": -529.39
+        "tong_kl_rong": -179.8766,
+        "tb_kl_rong": -16.3524,
+        "tong_gt_rong": -5172.45,
+        "tb_gt_rong": -470.22
       },
       "dat_lenh": [
         {
@@ -10948,6 +10971,19 @@
           "xu_huong": "↑ Lệnh mua nhiều hơn",
           "pct_du": 0.0792,
           "pct_kltb": -0.2839
+        },
+        {
+          "date": "15/12/2026",
+          "sl_mua": 282392.0,
+          "kl_mua": 1022771418.0,
+          "kltb_mua": 3622.0,
+          "sl_ban": 216182.0,
+          "kl_ban": 1081310427.0,
+          "kltb_ban": 5002.0,
+          "kl_rong": -58539009.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.2345,
+          "pct_kltb": -0.381
         }
       ],
       "tu_doanh": [
@@ -11241,18 +11277,18 @@
       ],
       [
         "Month 12",
-        "0.005676",
+        "0.003957",
         "Sideway or Weak",
-        "8.9653",
-        "89.6529",
-        "427.5137",
-        "4275.137",
-        "-178.3949",
-        "-5293.91",
-        "-17.8395",
-        "-529.39",
-        "48.92675",
-        "-0.294437",
+        "8.8301",
+        "97.1308",
+        "414.9001",
+        "4563.9016",
+        "-179.8766",
+        "-5172.45",
+        "-16.3524",
+        "-470.22",
+        "57.67509",
+        "-0.168279",
         "-2870.212376"
       ]
     ]
