@@ -1,8 +1,8 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "17/12/2026 23:30:49",
-  "last_session": "17/12/2026",
+  "updated_at": "19/12/2026 20:28:50",
+  "last_session": "18/12/2026",
   "months": {
     "January": {
       "stats": {
@@ -10568,15 +10568,15 @@
     },
     "December": {
       "stats": {
-        "tong_lenh_khop": 5333.4894,
-        "avg_lenh_20ng": 410.2684,
-        "tong_gtgd": 112.4682,
-        "avg_gtgd_20ng": 8.6514,
+        "tong_lenh_khop": 5819.4514,
+        "avg_lenh_20ng": 415.6751,
+        "tong_gtgd": 121.8805,
+        "avg_gtgd_20ng": 8.7058,
         "vnindex_dau_thang": 1652.64,
-        "vnindex_cuoi_thang": 1648.63,
-        "tang_truong": -0.0024,
+        "vnindex_cuoi_thang": 1643.33,
+        "tang_truong": -0.0056,
         "muc_do": "Sideway or Weak",
-        "so_phien": 13
+        "so_phien": 14
       },
       "vnindex": [
         {
@@ -10695,6 +10695,15 @@
           "low": 1647.36,
           "vol_kl": 366628500.0,
           "val_ty": 7256.65
+        },
+        {
+          "date": "18/12/2026",
+          "close": 1643.33,
+          "open": 1648.63,
+          "high": 1658.32,
+          "low": 1642.98,
+          "vol_kl": 485962000.0,
+          "val_ty": 9412.36
         }
       ],
       "khoi_ngoai": [
@@ -11056,6 +11065,19 @@
           "xu_huong": "↑ Lệnh mua nhiều hơn",
           "pct_du": 0.1675,
           "pct_kltb": -0.2406
+        },
+        {
+          "date": "18/12/2026",
+          "sl_mua": 307127.0,
+          "kl_mua": 1018447949.0,
+          "kltb_mua": 3316.0,
+          "sl_ban": 251818.0,
+          "kl_ban": 1080081630.0,
+          "kltb_ban": 4289.0,
+          "kl_rong": -61633681.0,
+          "xu_huong": "↑ Lệnh mua nhiều hơn",
+          "pct_du": 0.1801,
+          "pct_kltb": -0.2934
         }
       ],
       "tu_doanh": [
@@ -11349,18 +11371,18 @@
       ],
       [
         "Month 12",
-        "-0.002426",
+        "-0.005633",
         "Sideway or Weak",
-        "8.6514",
-        "112.4682",
-        "410.2684",
-        "5333.4894",
+        "8.7058",
+        "121.8805",
+        "415.6751",
+        "5819.4514",
         "-223.2786",
         "-6508.07",
         "-17.1753",
         "-500.62",
-        "67.32429",
-        "-0.02913",
+        "71.40698",
+        "0.029746",
         "-2870.212376"
       ]
     ]
