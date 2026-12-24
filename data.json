@@ -1,8 +1,8 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "23/12/2026 23:31:47",
-  "last_session": "22/12/2026",
+  "updated_at": "24/12/2026 18:20:02",
+  "last_session": "24/12/2026",
   "months": {
     "January": {
       "stats": {
@@ -10568,15 +10568,15 @@
     },
     "December": {
       "stats": {
-        "tong_lenh_khop": 6788.9647,
-        "avg_lenh_20ng": 424.3103,
-        "tong_gtgd": 140.2175,
-        "avg_gtgd_20ng": 8.7636,
+        "tong_lenh_khop": 7347.3169,
+        "avg_lenh_20ng": 432.1951,
+        "tong_gtgd": 150.6274,
+        "avg_gtgd_20ng": 8.8604,
         "vnindex_dau_thang": 1652.64,
-        "vnindex_cuoi_thang": 1619.59,
-        "tang_truong": -0.02,
+        "vnindex_cuoi_thang": 1571.11,
+        "tang_truong": -0.0493,
         "muc_do": "Sideway or Weak",
-        "so_phien": 16
+        "so_phien": 17
       },
       "vnindex": [
         {
@@ -10722,6 +10722,15 @@
           "low": 1593.94,
           "vol_kl": 461783800.0,
           "val_ty": 8786.81
+        },
+        {
+          "date": "24/12/2026",
+          "close": 1571.11,
+          "open": 1593.27,
+          "high": 1597.47,
+          "low": 1571.11,
+          "vol_kl": 558352200.0,
+          "val_ty": 10409.92
         }
       ],
       "khoi_ngoai": [
@@ -10962,13 +10971,27 @@
           "cuong_do": -0.0819,
           "xu_huong": "↓ Bán ròng tăng",
           "delta_gt": -0.3342
+        },
+        {
+          "date": "24/12/2026",
+          "kl_rong": 3647493.0,
+          "gt_rong": 167.69,
+          "kl_mua": 70420866.0,
+          "gt_mua": 1666.82,
+          "kl_ban": 66773373.0,
+          "gt_ban": 1499.13,
+          "pct_chg": -0.0215,
+          "trang_thai": "Mua ròng",
+          "cuong_do": 0.053,
+          "xu_huong": "↑↑ Mua ròng tăng mạnh",
+          "delta_gt": 0.2946
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -232.135,
-        "tb_kl_rong": -13.655,
-        "tong_gt_rong": -7035.82,
-        "tb_gt_rong": -413.87
+        "tong_kl_rong": -228.4875,
+        "tb_kl_rong": -12.6938,
+        "tong_gt_rong": -6868.13,
+        "tb_gt_rong": -381.56
       },
       "dat_lenh": [
         {
@@ -11191,6 +11214,19 @@
           "xu_huong": "↑↑ Lệnh mua tăng mạnh",
           "pct_du": 0.2749,
           "pct_kltb": -0.5069
+        },
+        {
+          "date": "24/12/2026",
+          "sl_mua": 378792.0,
+          "kl_mua": 1022044360.0,
+          "kltb_mua": 2698.0,
+          "sl_ban": 266952.0,
+          "kl_ban": 1079737314.0,
+          "kltb_ban": 4045.0,
+          "kl_rong": -57692954.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.2953,
+          "pct_kltb": -0.4993
         }
       ],
       "tu_doanh": [
@@ -11484,18 +11520,18 @@
       ],
       [
         "Month 12",
-        "-0.019998",
+        "-0.049333",
         "Sideway or Weak",
-        "8.7636",
-        "140.2175",
-        "424.3103",
-        "6788.9647",
-        "-232.135",
-        "-7035.82",
-        "-13.655",
-        "-413.87",
-        "82.31922",
-        "0.187109",
+        "8.8604",
+        "150.6274",
+        "432.1951",
+        "7347.3169",
+        "-228.4875",
+        "-6868.13",
+        "-12.6938",
+        "-381.56",
+        "84.96924",
+        "0.225325",
         "-2870.212376"
       ]
     ]
