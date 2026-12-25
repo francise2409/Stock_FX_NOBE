@@ -1,7 +1,7 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "24/12/2026 18:20:02",
+  "updated_at": "25/12/2026 19:49:35",
   "last_session": "24/12/2026",
   "months": {
     "January": {
@@ -10985,13 +10985,27 @@
           "cuong_do": 0.053,
           "xu_huong": "↑↑ Mua ròng tăng mạnh",
           "delta_gt": 0.2946
+        },
+        {
+          "date": "25/12/2026",
+          "kl_rong": -10814626.0,
+          "gt_rong": -499.03,
+          "kl_mua": 65145500.0,
+          "gt_mua": 1373.78,
+          "kl_ban": 75960126.0,
+          "gt_ban": 1872.8,
+          "pct_chg": 0.0,
+          "trang_thai": "Bán ròng",
+          "cuong_do": -0.1537,
+          "xu_huong": "↓ Bán ròng tăng",
+          "delta_gt": -0.1758
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -228.4875,
-        "tb_kl_rong": -12.6938,
-        "tong_gt_rong": -6868.13,
-        "tb_gt_rong": -381.56
+        "tong_kl_rong": -239.3021,
+        "tb_kl_rong": -12.5948,
+        "tong_gt_rong": -7367.16,
+        "tb_gt_rong": -387.75
       },
       "dat_lenh": [
         {
@@ -11227,6 +11241,19 @@
           "xu_huong": "↑↑ Lệnh mua tăng mạnh",
           "pct_du": 0.2953,
           "pct_kltb": -0.4993
+        },
+        {
+          "date": "25/12/2026",
+          "sl_mua": 361419.0,
+          "kl_mua": 1137784444.0,
+          "kltb_mua": 3148.0,
+          "sl_ban": 246807.0,
+          "kl_ban": 1066292457.0,
+          "kltb_ban": 4320.0,
+          "kl_rong": 71491987.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.3171,
+          "pct_kltb": -0.3723
         }
       ],
       "tu_doanh": [
@@ -11526,10 +11553,10 @@
         "150.6274",
         "432.1951",
         "7347.3169",
-        "-228.4875",
-        "-6868.13",
-        "-12.6938",
-        "-381.56",
+        "-239.3021",
+        "-7367.16",
+        "-12.5948",
+        "-387.75",
         "84.96924",
         "0.225325",
         "-2870.212376"
