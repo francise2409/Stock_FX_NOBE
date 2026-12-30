@@ -1,8 +1,8 @@
 {
   "file": "data/*.csv (CafeF API)",
   "source": "cafef_api",
-  "updated_at": "27/12/2026 23:30:45",
-  "last_session": "24/12/2026",
+  "updated_at": "30/12/2026 23:31:50",
+  "last_session": "30/12/2026",
   "months": {
     "January": {
       "stats": {
@@ -10568,15 +10568,15 @@
     },
     "December": {
       "stats": {
-        "tong_lenh_khop": 7347.3169,
-        "avg_lenh_20ng": 432.1951,
-        "tong_gtgd": 150.6274,
-        "avg_gtgd_20ng": 8.8604,
+        "tong_lenh_khop": 9179.8623,
+        "avg_lenh_20ng": 437.1363,
+        "tong_gtgd": 183.8916,
+        "avg_gtgd_20ng": 8.7567,
         "vnindex_dau_thang": 1652.64,
-        "vnindex_cuoi_thang": 1571.11,
-        "tang_truong": -0.0493,
+        "vnindex_cuoi_thang": 1574.46,
+        "tang_truong": -0.0473,
         "muc_do": "Sideway or Weak",
-        "so_phien": 17
+        "so_phien": 21
       },
       "vnindex": [
         {
@@ -10724,6 +10724,15 @@
           "val_ty": 8786.81
         },
         {
+          "date": "23/12/2026",
+          "close": 1605.59,
+          "open": 1618.28,
+          "high": 1619.31,
+          "low": 1598.58,
+          "vol_kl": 341845100.0,
+          "val_ty": 6681.27
+        },
+        {
           "date": "24/12/2026",
           "close": 1571.11,
           "open": 1593.27,
@@ -10731,6 +10740,33 @@
           "low": 1571.11,
           "vol_kl": 558352200.0,
           "val_ty": 10409.92
+        },
+        {
+          "date": "25/12/2026",
+          "close": 1573.14,
+          "open": 1572.68,
+          "high": 1583.86,
+          "low": 1557.25,
+          "vol_kl": 503879500.0,
+          "val_ty": 9112.48
+        },
+        {
+          "date": "28/12/2026",
+          "close": 1556.94,
+          "open": 1573.03,
+          "high": 1584.48,
+          "low": 1553.8,
+          "vol_kl": 588463800.0,
+          "val_ty": 10388.77
+        },
+        {
+          "date": "30/12/2026",
+          "close": 1574.46,
+          "open": 1570.28,
+          "high": 1574.93,
+          "low": 1561.87,
+          "vol_kl": 398357000.0,
+          "val_ty": 7081.71
         }
       ],
       "khoi_ngoai": [
@@ -10966,7 +11002,7 @@
           "gt_mua": 1287.48,
           "kl_ban": 62307383.0,
           "gt_ban": 1517.31,
-          "pct_chg": 0.0,
+          "pct_chg": -0.0086,
           "trang_thai": "Bán ròng",
           "cuong_do": -0.0819,
           "xu_huong": "↓ Bán ròng tăng",
@@ -10994,18 +11030,60 @@
           "gt_mua": 1373.78,
           "kl_ban": 75960126.0,
           "gt_ban": 1872.8,
-          "pct_chg": 0.0,
+          "pct_chg": 0.0013,
           "trang_thai": "Bán ròng",
           "cuong_do": -0.1537,
           "xu_huong": "↓ Bán ròng tăng",
           "delta_gt": -0.1758
+        },
+        {
+          "date": "28/12/2026",
+          "kl_rong": -186468.0,
+          "gt_rong": 176.89,
+          "kl_mua": 68563262.0,
+          "gt_mua": 1700.73,
+          "kl_ban": 68749730.0,
+          "gt_ban": 1523.84,
+          "pct_chg": -0.0103,
+          "trang_thai": "Mua ròng",
+          "cuong_do": 0.0549,
+          "xu_huong": "↑↑ Mua ròng tăng mạnh",
+          "delta_gt": 0.238
+        },
+        {
+          "date": "29/12/2026",
+          "kl_rong": 39510890.0,
+          "gt_rong": 556.59,
+          "kl_mua": 113803993.0,
+          "gt_mua": 2323.82,
+          "kl_ban": 74293103.0,
+          "gt_ban": 1767.23,
+          "pct_chg": 0.0,
+          "trang_thai": "Mua ròng",
+          "cuong_do": 0.1361,
+          "xu_huong": "↑↑ Mua ròng tăng mạnh",
+          "delta_gt": 0.3664
+        },
+        {
+          "date": "30/12/2026",
+          "kl_rong": 8999768.0,
+          "gt_rong": 236.77,
+          "kl_mua": 65872575.0,
+          "gt_mua": 1366.29,
+          "kl_ban": 56872807.0,
+          "gt_ban": 1129.51,
+          "pct_chg": 0.0018,
+          "trang_thai": "Mua ròng",
+          "cuong_do": 0.0949,
+          "xu_huong": "↑↑ Mua ròng tăng mạnh",
+          "delta_gt": -0.412
         }
       ],
       "nn_summary": {
-        "tong_kl_rong": -239.3021,
-        "tb_kl_rong": -12.5948,
-        "tong_gt_rong": -7367.16,
-        "tb_gt_rong": -387.75
+        "tong_kl_rong": -190.9779,
+        "tb_kl_rong": -8.6808,
+        "tong_gt_rong": -6396.9,
+        "tb_gt_rong": -290.77
       },
       "dat_lenh": [
         {
@@ -11254,6 +11332,45 @@
           "xu_huong": "↑↑ Lệnh mua tăng mạnh",
           "pct_du": 0.3171,
           "pct_kltb": -0.3723
+        },
+        {
+          "date": "28/12/2026",
+          "sl_mua": 385325.0,
+          "kl_mua": 1045547216.0,
+          "kltb_mua": 2713.0,
+          "sl_ban": 261512.0,
+          "kl_ban": 1158621398.0,
+          "kltb_ban": 4430.0,
+          "kl_rong": -113074182.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.3213,
+          "pct_kltb": -0.6329
+        },
+        {
+          "date": "29/12/2026",
+          "sl_mua": 392849.0,
+          "kl_mua": 1342192498.0,
+          "kltb_mua": 3417.0,
+          "sl_ban": 273990.0,
+          "kl_ban": 1295859496.0,
+          "kltb_ban": 4730.0,
+          "kl_rong": 46333002.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.3026,
+          "pct_kltb": -0.3843
+        },
+        {
+          "date": "30/12/2026",
+          "sl_mua": 294822.0,
+          "kl_mua": 866353128.0,
+          "kltb_mua": 2939.0,
+          "sl_ban": 227248.0,
+          "kl_ban": 947115835.0,
+          "kltb_ban": 4168.0,
+          "kl_rong": -80762707.0,
+          "xu_huong": "↑↑ Lệnh mua tăng mạnh",
+          "pct_du": 0.2292,
+          "pct_kltb": -0.4182
         }
       ],
       "tu_doanh": [
@@ -11547,18 +11664,18 @@
       ],
       [
         "Month 12",
-        "-0.049333",
+        "-0.047306",
         "Sideway or Weak",
-        "8.8604",
-        "150.6274",
-        "432.1951",
-        "7347.3169",
-        "-239.3021",
-        "-7367.16",
-        "-12.5948",
-        "-387.75",
-        "84.96924",
-        "0.225325",
+        "8.7567",
+        "183.8916",
+        "437.1363",
+        "9179.8623",
+        "-190.9779",
+        "-6396.9",
+        "-8.6808",
+        "-290.77",
+        "99.76814",
+        "0.438737",
         "-2870.212376"
       ]
     ]
